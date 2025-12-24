@@ -1,3 +1,5 @@
+/* app/globals.css (DROP-IN REPLACE ENTIRE FILE) */
+
 @import "tailwindcss";
 
 :root {
@@ -19,8 +21,153 @@
   }
 }
 
+/* ✅ Make sure the page background is not painted black by body/html */
+html, body {
+  background: transparent !important;
+}
+
+/* Keep your text color + fonts */
 body {
-  background: var(--background);
+  background: transparent !important; /* ✅ critical */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   Pokémon-ish Theme
+========================= */
+
+:root {
+  --poke-blue: #1f4fbf;
+  --poke-blue-dark: #173a8a;
+  --poke-yellow: #ffd200;
+  --poke-yellow-dark: #d3ac00;
+  --poke-red: #e3350d;
+
+  --panel: rgba(14, 18, 28, 0.55);
+  --panel-2: rgba(10, 14, 22, 0.38);
+  --border: rgba(255, 255, 255, 0.14);
+
+  --glow-blue: 0 0 0 2px rgba(31, 79, 191, 0.25), 0 18px 40px rgba(0, 0, 0, 0.28);
+  --glow-yellow: 0 0 0 2px rgba(255, 210, 0, 0.22), 0 18px 40px rgba(0, 0, 0, 0.22);
+}
+
+/* =========================
+   Background: sky -> ground
+   (forced so it can't be overridden)
+========================= */
+
+.poke-bg {
+  background:
+    radial-gradient(900px 520px at 20% 15%, rgba(255, 255, 255, 0.35), transparent 60%),
+    radial-gradient(700px 420px at 80% 20%, rgba(255, 255, 255, 0.28), transparent 60%),
+    linear-gradient(180deg,
+      #86d7ff 0%,
+      #7ac6ff 22%,
+      #bfe9ff 45%,
+      #f7e6a7 62%,
+      #e6c46a 100%) !important;
+
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle Pokéball-ish pattern overlay */
+.poke-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.10;
+  background:
+    radial-gradient(circle at 12% 28%, rgba(0,0,0,0.55) 0 8px, transparent 9px),
+    radial-gradient(circle at 12% 28%, rgba(255,255,255,0.75) 0 3px, transparent 4px),
+    radial-gradient(circle at 48% 62%, rgba(0,0,0,0.55) 0 9px, transparent 10px),
+    radial-gradient(circle at 48% 62%, rgba(255,255,255,0.75) 0 3px, transparent 4px),
+    radial-gradient(circle at 82% 38%, rgba(0,0,0,0.55) 0 7px, transparent 8px),
+    radial-gradient(circle at 82% 38%, rgba(255,255,255,0.75) 0 3px, transparent 4px);
+  background-size: 420px 420px;
+}
+
+/* Ensure content sits above overlay */
+.poke-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Panels */
+.poke-panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--glow-blue);
+  backdrop-filter: blur(10px);
+}
+
+.poke-panel--subtle {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.poke-title {
+  letter-spacing: 0.3px;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
+
+.poke-btn {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(31, 79, 191, 0.85), rgba(23, 58, 138, 0.85));
+  box-shadow: var(--glow-blue);
+  transition: transform 120ms ease, filter 120ms ease;
+  color: white;
+}
+
+.poke-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.poke-btn:active {
+  transform: translateY(0px);
+}
+
+.poke-btn--yellow {
+  background: linear-gradient(180deg, rgba(255, 210, 0, 0.92), rgba(211, 172, 0, 0.92));
+  color: #121212;
+  box-shadow: var(--glow-yellow);
+}
+
+.poke-chip {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.28);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.poke-hud-line {
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255, 210, 0, 0.9), rgba(31, 79, 191, 0.9));
+  opacity: 0.95;
+}
+
+.poke-input {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.35);
+  padding: 10px 12px;
+  outline: none;
+  color: white;
+}
+
+.poke-input:focus {
+  box-shadow: 0 0 0 3px rgba(255, 210, 0, 0.22);
+  border-color: rgba(255, 210, 0, 0.55);
 }

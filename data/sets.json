@@ -1,0 +1,6152 @@
+{
+  "bulbasaur": [
+    "solar-beam",
+    "power-whip",
+    "seed-bomb",
+    "vine-whip"
+  ],
+  "ivysaur": [
+    "solar-beam",
+    "power-whip",
+    "seed-bomb",
+    "vine-whip"
+  ],
+  "venusaur": [
+    "petal-dance",
+    "solar-beam",
+    "power-whip",
+    "petal-blizzard"
+  ],
+  "charmander": [
+    "flare-blitz",
+    "flamethrower",
+    "inferno",
+    "flame-burst"
+  ],
+  "charmeleon": [
+    "flare-blitz",
+    "flamethrower",
+    "inferno",
+    "flame-burst"
+  ],
+  "charizard": [
+    "heat-wave",
+    "air-slash",
+    "flamethrower",
+    "wing-attack"
+  ],
+  "squirtle": [
+    "wave-crash",
+    "hydro-pump",
+    "skull-bash",
+    "aqua-tail"
+  ],
+  "wartortle": [
+    "wave-crash",
+    "hydro-pump",
+    "skull-bash",
+    "aqua-tail"
+  ],
+  "blastoise": [
+    "wave-crash",
+    "hydro-pump",
+    "skull-bash",
+    "aqua-tail"
+  ],
+  "caterpie": [
+    "bug-bite",
+    "tackle",
+    "electroweb",
+    "snore"
+  ],
+  "metapod": [
+    "bug-bite",
+    "electroweb",
+    "harden",
+    "string-shot"
+  ],
+  "butterfree": [
+    "bug-buzz",
+    "bug-bite",
+    "air-slash",
+    "silver-wind"
+  ],
+  "weedle": [
+    "bug-bite",
+    "poison-sting",
+    "electroweb",
+    "string-shot"
+  ],
+  "kakuna": [
+    "bug-bite",
+    "electroweb",
+    "harden",
+    "string-shot"
+  ],
+  "beedrill": [
+    "outrage",
+    "poison-jab",
+    "venoshock",
+    "fell-stinger"
+  ],
+  "pidgey": [
+    "hurricane",
+    "air-slash",
+    "wing-attack",
+    "tackle"
+  ],
+  "pidgeotto": [
+    "hurricane",
+    "air-slash",
+    "wing-attack",
+    "gust"
+  ],
+  "pidgeot": [
+    "hurricane",
+    "air-slash",
+    "wing-attack",
+    "gust"
+  ],
+  "rattata": [
+    "double-edge",
+    "body-slam",
+    "hyper-fang",
+    "blizzard"
+  ],
+  "raticate": [
+    "double-edge",
+    "hyper-fang",
+    "tackle",
+    "quick-attack"
+  ],
+  "spearow": [
+    "drill-peck",
+    "aerial-ace",
+    "wing-attack",
+    "peck"
+  ],
+  "fearow": [
+    "drill-peck",
+    "pluck",
+    "drill-run",
+    "aerial-ace"
+  ],
+  "ekans": [
+    "belch",
+    "gunk-shot",
+    "sludge-bomb",
+    "bite"
+  ],
+  "arbok": [
+    "sludge-bomb",
+    "crunch",
+    "thunder-fang",
+    "ice-fang"
+  ],
+  "pikachu": [
+    "iron-tail",
+    "spark",
+    "thunder-shock",
+    "slam"
+  ],
+  "raichu": [
+    "thunder",
+    "thunder-punch",
+    "iron-tail",
+    "spark"
+  ],
+  "sandshrew": [
+    "earthquake",
+    "dig",
+    "bulldoze",
+    "slash"
+  ],
+  "sandslash": [
+    "dig",
+    "crush-claw",
+    "bulldoze",
+    "slash"
+  ],
+  "nidoran-f": [
+    "earth-power",
+    "crunch",
+    "bite",
+    "tackle"
+  ],
+  "nidorina": [
+    "earth-power",
+    "crunch",
+    "poison-fang",
+    "bite"
+  ],
+  "nidoqueen": [
+    "superpower",
+    "earth-power",
+    "crunch",
+    "bite"
+  ],
+  "nidoran-m": [
+    "poison-jab",
+    "earth-power",
+    "horn-attack",
+    "tackle"
+  ],
+  "nidorino": [
+    "poison-jab",
+    "earth-power",
+    "horn-attack",
+    "tackle"
+  ],
+  "nidoking": [
+    "megahorn",
+    "earth-power",
+    "poison-jab",
+    "thrash"
+  ],
+  "clefairy": [
+    "disarming-voice",
+    "fairy-wind",
+    "pound",
+    "tackle"
+  ],
+  "clefable": [
+    "moonblast",
+    "meteor-mash",
+    "alluring-voice",
+    "blizzard"
+  ],
+  "vulpix": [
+    "flamethrower",
+    "flame-burst",
+    "flame-wheel",
+    "incinerate"
+  ],
+  "ninetales": [
+    "flamethrower",
+    "inferno",
+    "incinerate",
+    "extrasensory"
+  ],
+  "jigglypuff": [
+    "covet",
+    "round",
+    "pound",
+    "disarming-voice"
+  ],
+  "wigglytuff": [
+    "double-edge",
+    "hyper-voice",
+    "body-slam",
+    "covet"
+  ],
+  "zubat": [
+    "air-slash",
+    "cross-poison",
+    "venoshock",
+    "air-cutter"
+  ],
+  "golbat": [
+    "air-slash",
+    "cross-poison",
+    "wing-attack",
+    "venoshock"
+  ],
+  "oddish": [
+    "petal-dance",
+    "giga-drain",
+    "moonblast",
+    "acid"
+  ],
+  "gloom": [
+    "petal-dance",
+    "giga-drain",
+    "moonblast",
+    "acid"
+  ],
+  "vileplume": [
+    "petal-dance",
+    "petal-blizzard",
+    "giga-drain",
+    "moonblast"
+  ],
+  "paras": [
+    "x-scissor",
+    "giga-drain",
+    "body-slam",
+    "slash"
+  ],
+  "parasect": [
+    "x-scissor",
+    "giga-drain",
+    "cross-poison",
+    "slash"
+  ],
+  "venonat": [
+    "bug-buzz",
+    "leech-life",
+    "signal-beam",
+    "psychic"
+  ],
+  "venomoth": [
+    "bug-buzz",
+    "leech-life",
+    "silver-wind",
+    "signal-beam"
+  ],
+  "diglett": [
+    "earthquake",
+    "earth-power",
+    "dig",
+    "bulldoze"
+  ],
+  "dugtrio": [
+    "earth-power",
+    "dig",
+    "tri-attack",
+    "night-slash"
+  ],
+  "meowth": [
+    "slash",
+    "play-rough",
+    "fake-out",
+    "scratch"
+  ],
+  "persian": [
+    "power-gem",
+    "slash",
+    "play-rough",
+    "scratch"
+  ],
+  "psyduck": [
+    "aqua-tail",
+    "water-pulse",
+    "bubble",
+    "water-gun"
+  ],
+  "golduck": [
+    "aqua-tail",
+    "water-pulse",
+    "water-gun",
+    "bubble"
+  ],
+  "mankey": [
+    "close-combat",
+    "cross-chop",
+    "thrash",
+    "outrage"
+  ],
+  "primeape": [
+    "close-combat",
+    "cross-chop",
+    "thrash",
+    "karate-chop"
+  ],
+  "growlithe": [
+    "flare-blitz",
+    "flamethrower",
+    "flame-burst",
+    "flame-wheel"
+  ],
+  "arcanine": [
+    "burn-up",
+    "flare-blitz",
+    "fire-fang",
+    "play-rough"
+  ],
+  "poliwag": [
+    "hydro-pump",
+    "double-edge",
+    "bubble-beam",
+    "earth-power"
+  ],
+  "poliwhirl": [
+    "hydro-pump",
+    "double-edge",
+    "bubble-beam",
+    "earth-power"
+  ],
+  "poliwrath": [
+    "dynamic-punch",
+    "submission",
+    "bubble-beam",
+    "body-slam"
+  ],
+  "abra": [
+    "dream-eater",
+    "double-edge",
+    "dynamic-punch",
+    "body-slam"
+  ],
+  "kadabra": [
+    "future-sight",
+    "psychic",
+    "psybeam",
+    "psyshock"
+  ],
+  "alakazam": [
+    "future-sight",
+    "psychic",
+    "psybeam",
+    "psyshock"
+  ],
+  "machop": [
+    "low-sweep",
+    "revenge",
+    "vital-throw",
+    "wake-up-slap"
+  ],
+  "machoke": [
+    "revenge",
+    "submission",
+    "low-sweep",
+    "vital-throw"
+  ],
+  "machamp": [
+    "revenge",
+    "drain-punch",
+    "low-sweep",
+    "vital-throw"
+  ],
+  "bellsprout": [
+    "power-whip",
+    "poison-jab",
+    "vine-whip",
+    "razor-leaf"
+  ],
+  "weepinbell": [
+    "power-whip",
+    "poison-jab",
+    "vine-whip",
+    "razor-leaf"
+  ],
+  "victreebel": [
+    "leaf-storm",
+    "leaf-blade",
+    "leaf-tornado",
+    "razor-leaf"
+  ],
+  "tentacool": [
+    "hydro-pump",
+    "sludge-wave",
+    "surf",
+    "poison-jab"
+  ],
+  "tentacruel": [
+    "sludge-wave",
+    "surf",
+    "poison-jab",
+    "bubble-beam"
+  ],
+  "geodude": [
+    "self-destruct",
+    "explosion",
+    "earthquake",
+    "stone-edge"
+  ],
+  "graveler": [
+    "self-destruct",
+    "explosion",
+    "earthquake",
+    "stone-edge"
+  ],
+  "golem": [
+    "self-destruct",
+    "explosion",
+    "earthquake",
+    "bulldoze"
+  ],
+  "ponyta": [
+    "flare-blitz",
+    "fire-blast",
+    "inferno",
+    "take-down"
+  ],
+  "rapidash": [
+    "megahorn",
+    "poison-jab",
+    "smart-strike",
+    "take-down"
+  ],
+  "slowpoke": [
+    "surf",
+    "psychic",
+    "zen-headbutt",
+    "water-pulse"
+  ],
+  "slowbro": [
+    "surf",
+    "psychic",
+    "zen-headbutt",
+    "water-pulse"
+  ],
+  "magnemite": [
+    "zap-cannon",
+    "flash-cannon",
+    "discharge",
+    "magnet-bomb"
+  ],
+  "magneton": [
+    "flash-cannon",
+    "discharge",
+    "tri-attack",
+    "magnet-bomb"
+  ],
+  "farfetchd": [
+    "brave-bird",
+    "air-slash",
+    "slash",
+    "leaf-blade"
+  ],
+  "doduo": [
+    "uproar",
+    "drill-peck",
+    "tri-attack",
+    "jump-kick"
+  ],
+  "dodrio": [
+    "tri-attack",
+    "uproar",
+    "drill-peck",
+    "wing-attack"
+  ],
+  "seel": [
+    "aqua-tail",
+    "dive",
+    "brine",
+    "ice-beam"
+  ],
+  "dewgong": [
+    "ice-beam",
+    "aqua-tail",
+    "dive",
+    "icy-wind"
+  ],
+  "grimer": [
+    "belch",
+    "gunk-shot",
+    "sludge-wave",
+    "sludge-bomb"
+  ],
+  "muk": [
+    "gunk-shot",
+    "sludge-wave",
+    "sludge-bomb",
+    "moonblast"
+  ],
+  "shellder": [
+    "hydro-pump",
+    "razor-shell",
+    "ice-beam",
+    "water-gun"
+  ],
+  "cloyster": [
+    "hydro-pump",
+    "ice-beam",
+    "aurora-beam",
+    "water-gun"
+  ],
+  "gastly": [
+    "shadow-ball",
+    "dream-eater",
+    "hex",
+    "dark-pulse"
+  ],
+  "haunter": [
+    "shadow-punch",
+    "shadow-ball",
+    "dream-eater",
+    "hex"
+  ],
+  "gengar": [
+    "shadow-punch",
+    "hex",
+    "dark-pulse",
+    "lick"
+  ],
+  "onix": [
+    "dig",
+    "rock-slide",
+    "iron-tail",
+    "rock-throw"
+  ],
+  "drowzee": [
+    "synchronoise",
+    "future-sight",
+    "psychic",
+    "psyshock"
+  ],
+  "hypno": [
+    "synchronoise",
+    "psychic",
+    "zen-headbutt",
+    "confusion"
+  ],
+  "krabby": [
+    "crabhammer",
+    "razor-shell",
+    "bubble-beam",
+    "water-gun"
+  ],
+  "kingler": [
+    "crabhammer",
+    "hammer-arm",
+    "razor-shell",
+    "bubble-beam"
+  ],
+  "voltorb": [
+    "self-destruct",
+    "explosion",
+    "discharge",
+    "spark"
+  ],
+  "electrode": [
+    "self-destruct",
+    "explosion",
+    "discharge",
+    "spark"
+  ],
+  "exeggcute": [
+    "solar-beam",
+    "extrasensory",
+    "giga-drain",
+    "uproar"
+  ],
+  "exeggutor": [
+    "leaf-storm",
+    "solar-beam",
+    "extrasensory",
+    "seed-bomb"
+  ],
+  "cubone": [
+    "thrash",
+    "double-edge",
+    "bone-club",
+    "stomping-tantrum"
+  ],
+  "marowak": [
+    "thrash",
+    "double-edge",
+    "bone-club",
+    "stomping-tantrum"
+  ],
+  "hitmonlee": [
+    "jump-kick",
+    "brick-break",
+    "low-sweep",
+    "rolling-kick"
+  ],
+  "hitmonchan": [
+    "drain-punch",
+    "revenge",
+    "mach-punch",
+    "vacuum-wave"
+  ],
+  "lickitung": [
+    "power-whip",
+    "slam",
+    "chip-away",
+    "stomp"
+  ],
+  "koffing": [
+    "self-destruct",
+    "explosion",
+    "belch",
+    "sludge-bomb"
+  ],
+  "weezing": [
+    "self-destruct",
+    "explosion",
+    "belch",
+    "sludge-bomb"
+  ],
+  "rhyhorn": [
+    "giga-impact",
+    "earthquake",
+    "stone-edge",
+    "drill-run"
+  ],
+  "rhydon": [
+    "earthquake",
+    "stone-edge",
+    "hammer-arm",
+    "bulldoze"
+  ],
+  "chansey": [
+    "covet",
+    "pound",
+    "tackle",
+    "echoed-voice"
+  ],
+  "tangela": [
+    "giga-drain",
+    "slam",
+    "vine-whip",
+    "mega-drain"
+  ],
+  "kangaskhan": [
+    "headbutt",
+    "chip-away",
+    "dizzy-punch",
+    "stomp"
+  ],
+  "horsea": [
+    "hydro-pump",
+    "blizzard",
+    "bubble-beam",
+    "water-pulse"
+  ],
+  "seadra": [
+    "hydro-pump",
+    "blizzard",
+    "bubble-beam",
+    "water-pulse"
+  ],
+  "goldeen": [
+    "megahorn",
+    "waterfall",
+    "blizzard",
+    "water-pulse"
+  ],
+  "seaking": [
+    "megahorn",
+    "waterfall",
+    "water-pulse",
+    "psybeam"
+  ],
+  "staryu": [
+    "surf",
+    "bubble-beam",
+    "brine",
+    "psychic"
+  ],
+  "starmie": [
+    "hydro-pump",
+    "surf",
+    "psychic",
+    "psybeam"
+  ],
+  "mr-mime": [
+    "psybeam",
+    "confusion",
+    "pound",
+    "double-slap"
+  ],
+  "scyther": [
+    "x-scissor",
+    "air-slash",
+    "wing-attack",
+    "aerial-ace"
+  ],
+  "jynx": [
+    "thrash",
+    "psychic",
+    "ice-punch",
+    "heart-stamp"
+  ],
+  "electabuzz": [
+    "giga-impact",
+    "thunder",
+    "thunderbolt",
+    "discharge"
+  ],
+  "magmar": [
+    "fire-blast",
+    "flamethrower",
+    "lava-plume",
+    "fire-punch"
+  ],
+  "pinsir": [
+    "superpower",
+    "x-scissor",
+    "bug-bite",
+    "strength"
+  ],
+  "tauros": [
+    "thrash",
+    "double-edge",
+    "raging-bull",
+    "horn-attack"
+  ],
+  "magikarp": [
+    "hydro-pump",
+    "bounce",
+    "tackle",
+    "splash"
+  ],
+  "gyarados": [
+    "aqua-tail",
+    "waterfall",
+    "brine",
+    "bite"
+  ],
+  "lapras": [
+    "hydro-pump",
+    "ice-beam",
+    "brine",
+    "water-pulse"
+  ],
+  "ditto": [
+    "transform",
+    "tackle",
+    "swift",
+    "bite"
+  ],
+  "eevee": [
+    "last-resort",
+    "double-edge",
+    "take-down",
+    "covet"
+  ],
+  "vaporeon": [
+    "double-edge",
+    "take-down",
+    "water-gun",
+    "bubble"
+  ],
+  "jolteon": [
+    "double-edge",
+    "take-down",
+    "thunder-shock",
+    "bite"
+  ],
+  "flareon": [
+    "double-edge",
+    "take-down",
+    "ember",
+    "swift"
+  ],
+  "porygon": [
+    "double-edge",
+    "tri-attack",
+    "tackle",
+    "discharge"
+  ],
+  "omanyte": [
+    "hydro-pump",
+    "surf",
+    "brine",
+    "ancient-power"
+  ],
+  "omastar": [
+    "crunch",
+    "brine",
+    "ancient-power",
+    "horn-attack"
+  ],
+  "kabuto": [
+    "stone-edge",
+    "liquidation",
+    "brine",
+    "ancient-power"
+  ],
+  "kabutops": [
+    "liquidation",
+    "slash",
+    "brine",
+    "night-slash"
+  ],
+  "aerodactyl": [
+    "hyper-beam",
+    "giga-impact",
+    "stone-edge",
+    "ancient-power"
+  ],
+  "snorlax": [
+    "last-resort",
+    "headbutt",
+    "covet",
+    "chip-away"
+  ],
+  "articuno": [
+    "hurricane",
+    "ice-beam",
+    "freeze-dry",
+    "gust"
+  ],
+  "zapdos": [
+    "zap-cannon",
+    "thunder",
+    "drill-peck",
+    "discharge"
+  ],
+  "moltres": [
+    "sky-attack",
+    "burn-up",
+    "overheat",
+    "hurricane"
+  ],
+  "dratini": [
+    "hyper-beam",
+    "outrage",
+    "dragon-rush",
+    "blizzard"
+  ],
+  "dragonair": [
+    "hyper-beam",
+    "outrage",
+    "dragon-rush",
+    "blizzard"
+  ],
+  "dragonite": [
+    "hurricane",
+    "dragon-rush",
+    "wing-attack",
+    "extreme-speed"
+  ],
+  "mewtwo": [
+    "psystrike",
+    "psychic",
+    "psycho-cut",
+    "confusion"
+  ],
+  "mew": [
+    "psychic",
+    "confusion",
+    "aura-sphere",
+    "ancient-power"
+  ],
+  "chikorita": [
+    "solar-beam",
+    "giga-drain",
+    "razor-leaf",
+    "magical-leaf"
+  ],
+  "bayleef": [
+    "solar-beam",
+    "giga-drain",
+    "razor-leaf",
+    "magical-leaf"
+  ],
+  "meganium": [
+    "petal-dance",
+    "solar-beam",
+    "petal-blizzard",
+    "giga-drain"
+  ],
+  "cyndaquil": [
+    "eruption",
+    "burn-up",
+    "overheat",
+    "double-edge"
+  ],
+  "quilava": [
+    "eruption",
+    "burn-up",
+    "overheat",
+    "double-edge"
+  ],
+  "typhlosion": [
+    "eruption",
+    "burn-up",
+    "overheat",
+    "double-edge"
+  ],
+  "totodile": [
+    "hydro-pump",
+    "thrash",
+    "superpower",
+    "aqua-tail"
+  ],
+  "croconaw": [
+    "hydro-pump",
+    "thrash",
+    "superpower",
+    "aqua-tail"
+  ],
+  "feraligatr": [
+    "hydro-pump",
+    "thrash",
+    "superpower",
+    "aqua-tail"
+  ],
+  "sentret": [
+    "double-edge",
+    "hyper-voice",
+    "slam",
+    "scratch"
+  ],
+  "furret": [
+    "double-edge",
+    "hyper-voice",
+    "slam",
+    "scratch"
+  ],
+  "hoothoot": [
+    "synchronoise",
+    "uproar",
+    "take-down",
+    "air-slash"
+  ],
+  "noctowl": [
+    "sky-attack",
+    "synchronoise",
+    "uproar",
+    "take-down"
+  ],
+  "ledyba": [
+    "double-edge",
+    "bug-buzz",
+    "air-slash",
+    "silver-wind"
+  ],
+  "ledian": [
+    "double-edge",
+    "bug-buzz",
+    "air-slash",
+    "silver-wind"
+  ],
+  "spinarak": [
+    "poison-jab",
+    "cross-poison",
+    "psychic",
+    "sucker-punch"
+  ],
+  "ariados": [
+    "bug-bite",
+    "fell-stinger",
+    "sucker-punch",
+    "poison-sting"
+  ],
+  "crobat": [
+    "cross-poison",
+    "wing-attack",
+    "venoshock",
+    "gust"
+  ],
+  "chinchou": [
+    "hydro-pump",
+    "discharge",
+    "bubble-beam",
+    "spark"
+  ],
+  "lanturn": [
+    "discharge",
+    "bubble-beam",
+    "spark",
+    "water-gun"
+  ],
+  "pichu": [
+    "spark",
+    "thunder-shock",
+    "body-slam",
+    "charge-beam"
+  ],
+  "cleffa": [
+    "moonblast",
+    "alluring-voice",
+    "body-slam",
+    "fairy-wind"
+  ],
+  "igglybuff": [
+    "double-edge",
+    "body-slam",
+    "alluring-voice",
+    "dazzling-gleam"
+  ],
+  "togepi": [
+    "double-edge",
+    "moonblast",
+    "fairy-wind",
+    "ancient-power"
+  ],
+  "togetic": [
+    "double-edge",
+    "air-slash",
+    "fairy-wind",
+    "extrasensory"
+  ],
+  "natu": [
+    "future-sight",
+    "psychic",
+    "air-slash",
+    "aerial-ace"
+  ],
+  "xatu": [
+    "future-sight",
+    "air-slash",
+    "psychic",
+    "peck"
+  ],
+  "mareep": [
+    "thunder",
+    "discharge",
+    "take-down",
+    "body-slam"
+  ],
+  "flaaffy": [
+    "thunder",
+    "discharge",
+    "take-down",
+    "power-gem"
+  ],
+  "ampharos": [
+    "zap-cannon",
+    "thunder-punch",
+    "discharge",
+    "dragon-pulse"
+  ],
+  "bellossom": [
+    "petal-dance",
+    "petal-blizzard",
+    "giga-drain",
+    "moonblast"
+  ],
+  "marill": [
+    "hydro-pump",
+    "aqua-tail",
+    "play-rough",
+    "bubble-beam"
+  ],
+  "azumarill": [
+    "hydro-pump",
+    "aqua-tail",
+    "play-rough",
+    "bubble-beam"
+  ],
+  "sudowoodo": [
+    "stone-edge",
+    "wood-hammer",
+    "hammer-arm",
+    "rock-slide"
+  ],
+  "politoed": [
+    "hydro-pump",
+    "bounce",
+    "blizzard",
+    "dig"
+  ],
+  "hoppip": [
+    "bounce",
+    "giga-drain",
+    "acrobatics",
+    "u-turn"
+  ],
+  "skiploom": [
+    "bounce",
+    "giga-drain",
+    "acrobatics",
+    "u-turn"
+  ],
+  "jumpluff": [
+    "bounce",
+    "giga-drain",
+    "acrobatics",
+    "u-turn"
+  ],
+  "aipom": [
+    "last-resort",
+    "swift",
+    "scratch",
+    "quick-attack"
+  ],
+  "sunkern": [
+    "solar-beam",
+    "double-edge",
+    "seed-bomb",
+    "giga-drain"
+  ],
+  "sunflora": [
+    "petal-dance",
+    "solar-beam",
+    "double-edge",
+    "giga-drain"
+  ],
+  "yanma": [
+    "air-slash",
+    "u-turn",
+    "air-cutter",
+    "uproar"
+  ],
+  "wooper": [
+    "earthquake",
+    "aqua-tail",
+    "muddy-water",
+    "blizzard"
+  ],
+  "quagsire": [
+    "earthquake",
+    "aqua-tail",
+    "muddy-water",
+    "mud-shot"
+  ],
+  "espeon": [
+    "double-edge",
+    "take-down",
+    "confusion",
+    "psybeam"
+  ],
+  "umbreon": [
+    "double-edge",
+    "take-down",
+    "bite",
+    "snarl"
+  ],
+  "murkrow": [
+    "foul-play",
+    "night-slash",
+    "sucker-punch",
+    "wing-attack"
+  ],
+  "slowking": [
+    "surf",
+    "psychic",
+    "power-gem",
+    "water-pulse"
+  ],
+  "misdreavus": [
+    "shadow-ball",
+    "hex",
+    "extrasensory",
+    "power-gem"
+  ],
+  "unown": [
+    "hidden-power",
+    "tackle",
+    "swift",
+    "bite"
+  ],
+  "wobbuffet": [
+    "mirror-coat",
+    "amnesia",
+    "counter",
+    "destiny-bond"
+  ],
+  "girafarig": [
+    "psychic",
+    "stomp",
+    "psybeam",
+    "confusion"
+  ],
+  "pineco": [
+    "self-destruct",
+    "explosion",
+    "double-edge",
+    "bug-bite"
+  ],
+  "forretress": [
+    "self-destruct",
+    "zap-cannon",
+    "mirror-shot",
+    "bug-bite"
+  ],
+  "dunsparce": [
+    "double-edge",
+    "hyper-drill",
+    "dragon-rush",
+    "drill-run"
+  ],
+  "gligar": [
+    "crabhammer",
+    "mud-bomb",
+    "sky-uppercut",
+    "acrobatics"
+  ],
+  "steelix": [
+    "crunch",
+    "thunder-fang",
+    "ice-fang",
+    "fire-fang"
+  ],
+  "snubbull": [
+    "last-resort",
+    "play-rough",
+    "thunder-fang",
+    "ice-fang"
+  ],
+  "granbull": [
+    "last-resort",
+    "outrage",
+    "play-rough",
+    "thunder-fang"
+  ],
+  "qwilfish": [
+    "aqua-tail",
+    "poison-jab",
+    "brine",
+    "water-gun"
+  ],
+  "scizor": [
+    "iron-head",
+    "air-slash",
+    "bullet-punch",
+    "fury-cutter"
+  ],
+  "shuckle": [
+    "stone-edge",
+    "rock-slide",
+    "struggle-bug",
+    "bug-bite"
+  ],
+  "heracross": [
+    "close-combat",
+    "megahorn",
+    "thrash",
+    "brick-break"
+  ],
+  "sneasel": [
+    "feint-attack",
+    "avalanche",
+    "icy-wind",
+    "slash"
+  ],
+  "teddiursa": [
+    "covet",
+    "slash",
+    "high-horsepower",
+    "play-rough"
+  ],
+  "ursaring": [
+    "covet",
+    "slash",
+    "high-horsepower",
+    "play-rough"
+  ],
+  "slugma": [
+    "flamethrower",
+    "lava-plume",
+    "flame-burst",
+    "earth-power"
+  ],
+  "magcargo": [
+    "flamethrower",
+    "earth-power",
+    "lava-plume",
+    "rock-slide"
+  ],
+  "swinub": [
+    "blizzard",
+    "earthquake",
+    "mud-bomb",
+    "take-down"
+  ],
+  "piloswine": [
+    "ice-fang",
+    "mud-bomb",
+    "take-down",
+    "horn-attack"
+  ],
+  "corsola": [
+    "power-gem",
+    "bubble-beam",
+    "earth-power",
+    "ancient-power"
+  ],
+  "remoraid": [
+    "hyper-beam",
+    "hydro-pump",
+    "blizzard",
+    "water-pulse"
+  ],
+  "octillery": [
+    "gunk-shot",
+    "octazooka",
+    "water-pulse",
+    "bubble-beam"
+  ],
+  "delibird": [
+    "brave-bird",
+    "blizzard",
+    "drill-peck",
+    "bounce"
+  ],
+  "mantine": [
+    "bounce",
+    "wing-attack",
+    "air-slash",
+    "signal-beam"
+  ],
+  "skarmory": [
+    "brave-bird",
+    "drill-peck",
+    "air-slash",
+    "steel-wing"
+  ],
+  "houndour": [
+    "foul-play",
+    "flamethrower",
+    "crunch",
+    "bite"
+  ],
+  "houndoom": [
+    "foul-play",
+    "flamethrower",
+    "bite",
+    "fire-fang"
+  ],
+  "kingdra": [
+    "wave-crash",
+    "hydro-pump",
+    "dragon-pulse",
+    "bubble-beam"
+  ],
+  "phanpy": [
+    "last-resort",
+    "double-edge",
+    "bulldoze",
+    "take-down"
+  ],
+  "donphan": [
+    "bulldoze",
+    "stomping-tantrum",
+    "horn-attack",
+    "thunder-fang"
+  ],
+  "porygon2": [
+    "hyper-beam",
+    "zap-cannon",
+    "tri-attack",
+    "tackle"
+  ],
+  "stantler": [
+    "double-edge",
+    "take-down",
+    "jump-kick",
+    "stomp"
+  ],
+  "smeargle": [
+    "sketch",
+    "tackle",
+    "swift",
+    "bite"
+  ],
+  "tyrogue": [
+    "brick-break",
+    "earthquake",
+    "body-slam",
+    "facade"
+  ],
+  "hitmontop": [
+    "rolling-kick",
+    "revenge",
+    "dig",
+    "sucker-punch"
+  ],
+  "smoochum": [
+    "blizzard",
+    "psychic",
+    "ice-punch",
+    "heart-stamp"
+  ],
+  "elekid": [
+    "thunder",
+    "thunderbolt",
+    "discharge",
+    "thunder-punch"
+  ],
+  "magby": [
+    "fire-blast",
+    "flamethrower",
+    "lava-plume",
+    "fire-punch"
+  ],
+  "miltank": [
+    "body-slam",
+    "blizzard",
+    "stomp",
+    "headbutt"
+  ],
+  "blissey": [
+    "covet",
+    "pound",
+    "tackle",
+    "echoed-voice"
+  ],
+  "raikou": [
+    "zap-cannon",
+    "thunder",
+    "discharge",
+    "spark"
+  ],
+  "entei": [
+    "eruption",
+    "fire-blast",
+    "lava-plume",
+    "flame-wheel"
+  ],
+  "suicune": [
+    "hydro-pump",
+    "surf",
+    "bubble-beam",
+    "water-pulse"
+  ],
+  "larvitar": [
+    "hyper-beam",
+    "earthquake",
+    "stone-edge",
+    "thrash"
+  ],
+  "pupitar": [
+    "hyper-beam",
+    "earthquake",
+    "stone-edge",
+    "thrash"
+  ],
+  "tyranitar": [
+    "dark-pulse",
+    "crunch",
+    "rock-slide",
+    "earthquake"
+  ],
+  "lugia": [
+    "sky-attack",
+    "future-sight",
+    "aeroblast",
+    "hydro-pump"
+  ],
+  "ho-oh": [
+    "sky-attack",
+    "burn-up",
+    "overheat",
+    "fire-blast"
+  ],
+  "celebi": [
+    "leaf-storm",
+    "future-sight",
+    "magical-leaf",
+    "confusion"
+  ],
+  "treecko": [
+    "leaf-storm",
+    "energy-ball",
+    "giga-drain",
+    "leafage"
+  ],
+  "grovyle": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "leafage"
+  ],
+  "sceptile": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "leafage"
+  ],
+  "torchic": [
+    "flare-blitz",
+    "flamethrower",
+    "flame-burst",
+    "flame-charge"
+  ],
+  "combusken": [
+    "flare-blitz",
+    "blaze-kick",
+    "sky-uppercut",
+    "flame-charge"
+  ],
+  "blaziken": [
+    "high-jump-kick",
+    "flare-blitz",
+    "blaze-kick",
+    "sky-uppercut"
+  ],
+  "mudkip": [
+    "hydro-pump",
+    "surf",
+    "water-pulse",
+    "take-down"
+  ],
+  "marshtomp": [
+    "muddy-water",
+    "mud-shot",
+    "mud-bomb",
+    "take-down"
+  ],
+  "swampert": [
+    "muddy-water",
+    "mud-shot",
+    "mud-bomb",
+    "take-down"
+  ],
+  "poochyena": [
+    "crunch",
+    "bite",
+    "sucker-punch",
+    "play-rough"
+  ],
+  "mightyena": [
+    "crunch",
+    "bite",
+    "thief",
+    "snarl"
+  ],
+  "zigzagoon": [
+    "double-edge",
+    "take-down",
+    "headbutt",
+    "covet"
+  ],
+  "linoone": [
+    "slash",
+    "take-down",
+    "headbutt",
+    "covet"
+  ],
+  "wurmple": [
+    "bug-bite",
+    "tackle",
+    "electroweb",
+    "snore"
+  ],
+  "silcoon": [
+    "bug-bite",
+    "tackle",
+    "electroweb",
+    "poison-sting"
+  ],
+  "beautifly": [
+    "bug-buzz",
+    "leech-life",
+    "air-slash",
+    "gust"
+  ],
+  "cascoon": [
+    "bug-bite",
+    "tackle",
+    "electroweb",
+    "poison-sting"
+  ],
+  "dustox": [
+    "bug-buzz",
+    "leech-life",
+    "venoshock",
+    "silver-wind"
+  ],
+  "lotad": [
+    "energy-ball",
+    "blizzard",
+    "giga-drain",
+    "bubble-beam"
+  ],
+  "lombre": [
+    "giga-drain",
+    "bubble-beam",
+    "water-gun",
+    "knock-off"
+  ],
+  "ludicolo": [
+    "double-edge",
+    "bubble-beam",
+    "dive",
+    "blizzard"
+  ],
+  "seedot": [
+    "explosion",
+    "mega-drain",
+    "headbutt",
+    "sucker-punch"
+  ],
+  "nuzleaf": [
+    "explosion",
+    "razor-leaf",
+    "feint-attack",
+    "razor-wind"
+  ],
+  "shiftry": [
+    "leaf-blade",
+    "hurricane",
+    "leaf-tornado",
+    "feint-attack"
+  ],
+  "taillow": [
+    "brave-bird",
+    "air-slash",
+    "facade",
+    "wing-attack"
+  ],
+  "swellow": [
+    "brave-bird",
+    "air-slash",
+    "pluck",
+    "wing-attack"
+  ],
+  "wingull": [
+    "brave-bird",
+    "hurricane",
+    "blizzard",
+    "air-slash"
+  ],
+  "pelipper": [
+    "air-slash",
+    "wing-attack",
+    "water-pulse",
+    "water-gun"
+  ],
+  "ralts": [
+    "future-sight",
+    "dream-eater",
+    "psychic",
+    "alluring-voice"
+  ],
+  "kirlia": [
+    "future-sight",
+    "dream-eater",
+    "psychic",
+    "alluring-voice"
+  ],
+  "gardevoir": [
+    "dazzling-gleam",
+    "psychic",
+    "confusion",
+    "mystical-fire"
+  ],
+  "surskit": [
+    "bug-buzz",
+    "blizzard",
+    "bubble-beam",
+    "water-gun"
+  ],
+  "masquerain": [
+    "silver-wind",
+    "bubble-beam",
+    "air-cutter",
+    "ominous-wind"
+  ],
+  "shroomish": [
+    "seed-bomb",
+    "giga-drain",
+    "body-slam",
+    "headbutt"
+  ],
+  "breloom": [
+    "sky-uppercut",
+    "brick-break",
+    "mach-punch",
+    "force-palm"
+  ],
+  "slakoth": [
+    "blizzard",
+    "headbutt",
+    "chip-away",
+    "play-rough"
+  ],
+  "vigoroth": [
+    "focus-punch",
+    "uproar",
+    "slash",
+    "chip-away"
+  ],
+  "slaking": [
+    "slash",
+    "chip-away",
+    "sucker-punch",
+    "covet"
+  ],
+  "nincada": [
+    "bug-buzz",
+    "dig",
+    "facade",
+    "scratch"
+  ],
+  "ninjask": [
+    "aerial-ace",
+    "dig",
+    "bug-bite",
+    "fury-cutter"
+  ],
+  "shedinja": [
+    "phantom-force",
+    "shadow-claw",
+    "shadow-ball",
+    "dig"
+  ],
+  "whismur": [
+    "synchronoise",
+    "uproar",
+    "hyper-voice",
+    "body-slam"
+  ],
+  "loudred": [
+    "synchronoise",
+    "uproar",
+    "hyper-voice",
+    "body-slam"
+  ],
+  "exploud": [
+    "synchronoise",
+    "uproar",
+    "hyper-voice",
+    "crunch"
+  ],
+  "makuhita": [
+    "focus-punch",
+    "close-combat",
+    "vital-throw",
+    "wake-up-slap"
+  ],
+  "hariyama": [
+    "focus-punch",
+    "vital-throw",
+    "wake-up-slap",
+    "force-palm"
+  ],
+  "azurill": [
+    "slam",
+    "body-slam",
+    "alluring-voice",
+    "blizzard"
+  ],
+  "nosepass": [
+    "stone-edge",
+    "zap-cannon",
+    "power-gem",
+    "rock-slide"
+  ],
+  "skitty": [
+    "double-edge",
+    "covet",
+    "tackle",
+    "fake-out"
+  ],
+  "delcatty": [
+    "play-rough",
+    "blizzard",
+    "tackle",
+    "fake-out"
+  ],
+  "sableye": [
+    "shadow-claw",
+    "knock-off",
+    "feint-attack",
+    "power-gem"
+  ],
+  "mawile": [
+    "play-rough",
+    "iron-head",
+    "fairy-wind",
+    "crunch"
+  ],
+  "aron": [
+    "iron-tail",
+    "double-edge",
+    "iron-head",
+    "rock-slide"
+  ],
+  "lairon": [
+    "iron-tail",
+    "double-edge",
+    "iron-head",
+    "rock-tomb"
+  ],
+  "aggron": [
+    "iron-tail",
+    "double-edge",
+    "iron-head",
+    "rock-tomb"
+  ],
+  "meditite": [
+    "high-jump-kick",
+    "zen-headbutt",
+    "confusion",
+    "psybeam"
+  ],
+  "medicham": [
+    "high-jump-kick",
+    "zen-headbutt",
+    "fire-punch",
+    "ice-punch"
+  ],
+  "electrike": [
+    "thunder",
+    "wild-charge",
+    "discharge",
+    "shock-wave"
+  ],
+  "manectric": [
+    "thunder",
+    "wild-charge",
+    "discharge",
+    "spark"
+  ],
+  "plusle": [
+    "last-resort",
+    "thunder",
+    "discharge",
+    "spark"
+  ],
+  "minun": [
+    "last-resort",
+    "thunder",
+    "discharge",
+    "spark"
+  ],
+  "volbeat": [
+    "double-edge",
+    "bug-buzz",
+    "signal-beam",
+    "play-rough"
+  ],
+  "illumise": [
+    "bug-buzz",
+    "play-rough",
+    "struggle-bug",
+    "zen-headbutt"
+  ],
+  "roselia": [
+    "petal-blizzard",
+    "giga-drain",
+    "magical-leaf",
+    "mega-drain"
+  ],
+  "gulpin": [
+    "belch",
+    "gunk-shot",
+    "sludge-bomb",
+    "sludge"
+  ],
+  "swalot": [
+    "gunk-shot",
+    "belch",
+    "sludge-bomb",
+    "sludge"
+  ],
+  "carvanha": [
+    "liquidation",
+    "crunch",
+    "blizzard",
+    "bite"
+  ],
+  "sharpedo": [
+    "skull-bash",
+    "night-slash",
+    "liquidation",
+    "crunch"
+  ],
+  "wailmer": [
+    "water-spout",
+    "hydro-pump",
+    "dive",
+    "brine"
+  ],
+  "wailord": [
+    "hydro-pump",
+    "dive",
+    "brine",
+    "water-pulse"
+  ],
+  "numel": [
+    "earthquake",
+    "double-edge",
+    "earth-power",
+    "flamethrower"
+  ],
+  "camerupt": [
+    "eruption",
+    "earth-power",
+    "lava-plume",
+    "flame-burst"
+  ],
+  "torkoal": [
+    "eruption",
+    "heat-wave",
+    "flamethrower",
+    "inferno"
+  ],
+  "spoink": [
+    "psychic",
+    "psyshock",
+    "psybeam",
+    "confusion"
+  ],
+  "grumpig": [
+    "belch",
+    "psychic",
+    "psybeam",
+    "psyshock"
+  ],
+  "spinda": [
+    "double-edge",
+    "thrash",
+    "uproar",
+    "dizzy-punch"
+  ],
+  "trapinch": [
+    "earthquake",
+    "superpower",
+    "earth-power",
+    "dig"
+  ],
+  "vibrava": [
+    "earthquake",
+    "dig",
+    "dragon-rush",
+    "earth-power"
+  ],
+  "flygon": [
+    "dragon-claw",
+    "earthquake",
+    "earth-power",
+    "dragon-breath"
+  ],
+  "cacnea": [
+    "energy-ball",
+    "needle-arm",
+    "sucker-punch",
+    "absorb"
+  ],
+  "cacturne": [
+    "sucker-punch",
+    "needle-arm",
+    "feint-attack",
+    "assurance"
+  ],
+  "swablu": [
+    "take-down",
+    "moonblast",
+    "round",
+    "aerial-ace"
+  ],
+  "altaria": [
+    "dragon-pulse",
+    "pluck",
+    "moonblast",
+    "take-down"
+  ],
+  "zangoose": [
+    "crush-claw",
+    "slash",
+    "scratch",
+    "quick-attack"
+  ],
+  "seviper": [
+    "belch",
+    "sludge-bomb",
+    "poison-jab",
+    "venoshock"
+  ],
+  "lunatone": [
+    "future-sight",
+    "stone-edge",
+    "psychic",
+    "moonblast"
+  ],
+  "solrock": [
+    "flare-blitz",
+    "stone-edge",
+    "solar-beam",
+    "psychic"
+  ],
+  "barboach": [
+    "earthquake",
+    "future-sight",
+    "aqua-tail",
+    "muddy-water"
+  ],
+  "whiscash": [
+    "thrash",
+    "belch",
+    "earthquake",
+    "future-sight"
+  ],
+  "corphish": [
+    "crabhammer",
+    "razor-shell",
+    "bubble-beam",
+    "water-gun"
+  ],
+  "crawdaunt": [
+    "crabhammer",
+    "crunch",
+    "razor-shell",
+    "bubble-beam"
+  ],
+  "baltoy": [
+    "self-destruct",
+    "explosion",
+    "earth-power",
+    "extrasensory"
+  ],
+  "claydol": [
+    "hyper-beam",
+    "self-destruct",
+    "earth-power",
+    "extrasensory"
+  ],
+  "lileep": [
+    "energy-ball",
+    "giga-drain",
+    "ancient-power",
+    "mega-drain"
+  ],
+  "cradily": [
+    "energy-ball",
+    "giga-drain",
+    "ancient-power",
+    "mega-drain"
+  ],
+  "anorith": [
+    "x-scissor",
+    "ancient-power",
+    "smack-down",
+    "bug-bite"
+  ],
+  "armaldo": [
+    "x-scissor",
+    "smack-down",
+    "ancient-power",
+    "bug-bite"
+  ],
+  "feebas": [
+    "double-edge",
+    "dive",
+    "blizzard",
+    "brine"
+  ],
+  "milotic": [
+    "aqua-tail",
+    "water-pulse",
+    "water-gun",
+    "tackle"
+  ],
+  "castform": [
+    "fire-blast",
+    "hydro-pump",
+    "blizzard",
+    "hurricane"
+  ],
+  "kecleon": [
+    "slash",
+    "scratch",
+    "thief",
+    "shadow-claw"
+  ],
+  "shuppet": [
+    "phantom-force",
+    "shadow-ball",
+    "hex",
+    "knock-off"
+  ],
+  "banette": [
+    "phantom-force",
+    "shadow-ball",
+    "hex",
+    "knock-off"
+  ],
+  "duskull": [
+    "future-sight",
+    "shadow-ball",
+    "hex",
+    "shadow-sneak"
+  ],
+  "dusclops": [
+    "shadow-punch",
+    "fire-punch",
+    "ice-punch",
+    "thunder-punch"
+  ],
+  "tropius": [
+    "leaf-storm",
+    "solar-beam",
+    "outrage",
+    "air-slash"
+  ],
+  "chimecho": [
+    "synchronoise",
+    "double-edge",
+    "extrasensory",
+    "confusion"
+  ],
+  "absol": [
+    "future-sight",
+    "knock-off",
+    "night-slash",
+    "sucker-punch"
+  ],
+  "wynaut": [
+    "mirror-coat",
+    "amnesia",
+    "counter",
+    "splash"
+  ],
+  "snorunt": [
+    "blizzard",
+    "headbutt",
+    "ice-fang",
+    "powder-snow"
+  ],
+  "glalie": [
+    "freeze-dry",
+    "icicle-crash",
+    "headbutt",
+    "ice-fang"
+  ],
+  "spheal": [
+    "blizzard",
+    "surf",
+    "liquidation",
+    "brine"
+  ],
+  "sealeo": [
+    "blizzard",
+    "surf",
+    "liquidation",
+    "brine"
+  ],
+  "walrein": [
+    "blizzard",
+    "surf",
+    "ice-fang",
+    "crunch"
+  ],
+  "clamperl": [
+    "dive",
+    "blizzard",
+    "ice-beam",
+    "water-gun"
+  ],
+  "huntail": [
+    "hydro-pump",
+    "aqua-tail",
+    "dive",
+    "water-pulse"
+  ],
+  "gorebyss": [
+    "hydro-pump",
+    "aqua-tail",
+    "dive",
+    "water-pulse"
+  ],
+  "relicanth": [
+    "head-smash",
+    "hydro-pump",
+    "double-edge",
+    "aqua-tail"
+  ],
+  "luvdisc": [
+    "water-pulse",
+    "take-down",
+    "water-gun",
+    "heart-stamp"
+  ],
+  "bagon": [
+    "outrage",
+    "double-edge",
+    "dragon-claw",
+    "dragon-breath"
+  ],
+  "shelgon": [
+    "outrage",
+    "double-edge",
+    "dragon-claw",
+    "dragon-breath"
+  ],
+  "salamence": [
+    "fly",
+    "double-edge",
+    "dragon-claw",
+    "dragon-breath"
+  ],
+  "beldum": [
+    "steel-beam",
+    "iron-head",
+    "zen-headbutt",
+    "take-down"
+  ],
+  "metang": [
+    "hyper-beam",
+    "zen-headbutt",
+    "psychic",
+    "meteor-mash"
+  ],
+  "metagross": [
+    "hyper-beam",
+    "hammer-arm",
+    "zen-headbutt",
+    "psychic"
+  ],
+  "regirock": [
+    "explosion",
+    "hyper-beam",
+    "stone-edge",
+    "superpower"
+  ],
+  "regice": [
+    "explosion",
+    "hyper-beam",
+    "blizzard",
+    "superpower"
+  ],
+  "registeel": [
+    "explosion",
+    "hyper-beam",
+    "superpower",
+    "zap-cannon"
+  ],
+  "latias": [
+    "mist-ball",
+    "psychic",
+    "dragon-pulse",
+    "zen-headbutt"
+  ],
+  "latios": [
+    "luster-purge",
+    "psychic",
+    "dragon-pulse",
+    "zen-headbutt"
+  ],
+  "kyogre": [
+    "water-spout",
+    "origin-pulse",
+    "hydro-pump",
+    "aqua-tail"
+  ],
+  "groudon": [
+    "precipice-blades",
+    "eruption",
+    "earth-power",
+    "earthquake"
+  ],
+  "rayquaza": [
+    "dragon-ascent",
+    "hyper-beam",
+    "outrage",
+    "hurricane"
+  ],
+  "jirachi": [
+    "doom-desire",
+    "future-sight",
+    "last-resort",
+    "double-edge"
+  ],
+  "deoxys-normal": [
+    "psycho-boost",
+    "hyper-beam",
+    "psychic",
+    "psyshock"
+  ],
+  "turtwig": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "razor-leaf"
+  ],
+  "grotle": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "razor-leaf"
+  ],
+  "torterra": [
+    "wood-hammer",
+    "leaf-storm",
+    "earthquake",
+    "headlong-rush"
+  ],
+  "chimchar": [
+    "flamethrower",
+    "flame-wheel",
+    "ember",
+    "brick-break"
+  ],
+  "monferno": [
+    "close-combat",
+    "flare-blitz",
+    "flame-wheel",
+    "mach-punch"
+  ],
+  "infernape": [
+    "close-combat",
+    "flare-blitz",
+    "raging-fury",
+    "flame-wheel"
+  ],
+  "piplup": [
+    "hydro-pump",
+    "double-edge",
+    "bubble-beam",
+    "brine"
+  ],
+  "prinplup": [
+    "hydro-pump",
+    "bubble-beam",
+    "brine",
+    "water-gun"
+  ],
+  "empoleon": [
+    "wave-crash",
+    "hydro-pump",
+    "metal-claw",
+    "bubble-beam"
+  ],
+  "starly": [
+    "giga-impact",
+    "brave-bird",
+    "take-down",
+    "air-slash"
+  ],
+  "staravia": [
+    "giga-impact",
+    "brave-bird",
+    "take-down",
+    "air-slash"
+  ],
+  "staraptor": [
+    "brave-bird",
+    "close-combat",
+    "take-down",
+    "wing-attack"
+  ],
+  "bidoof": [
+    "superpower",
+    "take-down",
+    "hyper-fang",
+    "headbutt"
+  ],
+  "bibarel": [
+    "double-edge",
+    "superpower",
+    "take-down",
+    "hyper-fang"
+  ],
+  "kricketot": [
+    "lunge",
+    "skitter-smack",
+    "struggle-bug",
+    "bug-bite"
+  ],
+  "kricketune": [
+    "bug-buzz",
+    "x-scissor",
+    "fury-cutter",
+    "fell-stinger"
+  ],
+  "shinx": [
+    "wild-charge",
+    "discharge",
+    "volt-switch",
+    "spark"
+  ],
+  "luxio": [
+    "wild-charge",
+    "discharge",
+    "volt-switch",
+    "spark"
+  ],
+  "luxray": [
+    "wild-charge",
+    "discharge",
+    "volt-switch",
+    "spark"
+  ],
+  "budew": [
+    "petal-dance",
+    "poison-jab",
+    "dazzling-gleam",
+    "mega-drain"
+  ],
+  "roserade": [
+    "petal-dance",
+    "petal-blizzard",
+    "giga-drain",
+    "magical-leaf"
+  ],
+  "cranidos": [
+    "head-smash",
+    "blizzard",
+    "take-down",
+    "headbutt"
+  ],
+  "rampardos": [
+    "head-smash",
+    "take-down",
+    "headbutt",
+    "ancient-power"
+  ],
+  "shieldon": [
+    "iron-head",
+    "blizzard",
+    "take-down",
+    "ancient-power"
+  ],
+  "bastiodon": [
+    "iron-head",
+    "blizzard",
+    "take-down",
+    "ancient-power"
+  ],
+  "burmy": [
+    "struggle-bug",
+    "bug-bite",
+    "hidden-power",
+    "tackle"
+  ],
+  "wormadam-plant": [
+    "leaf-storm",
+    "bug-buzz",
+    "bug-bite",
+    "psychic"
+  ],
+  "mothim": [
+    "bug-buzz",
+    "lunge",
+    "bug-bite",
+    "air-slash"
+  ],
+  "combee": [
+    "bug-buzz",
+    "bug-bite",
+    "lunge",
+    "struggle-bug"
+  ],
+  "vespiquen": [
+    "bug-bite",
+    "air-slash",
+    "struggle-bug",
+    "slash"
+  ],
+  "pachirisu": [
+    "last-resort",
+    "thunder",
+    "discharge",
+    "spark"
+  ],
+  "buizel": [
+    "aqua-tail",
+    "liquidation",
+    "razor-wind",
+    "water-gun"
+  ],
+  "floatzel": [
+    "liquidation",
+    "crunch",
+    "ice-fang",
+    "razor-wind"
+  ],
+  "cherubi": [
+    "solar-beam",
+    "petal-dance",
+    "double-edge",
+    "petal-blizzard"
+  ],
+  "cherrim": [
+    "solar-beam",
+    "double-edge",
+    "petal-blizzard",
+    "take-down"
+  ],
+  "shellos": [
+    "muddy-water",
+    "blizzard",
+    "water-pulse",
+    "earth-power"
+  ],
+  "gastrodon": [
+    "earth-power",
+    "muddy-water",
+    "blizzard",
+    "mud-bomb"
+  ],
+  "ambipom": [
+    "last-resort",
+    "swift",
+    "scratch",
+    "quick-attack"
+  ],
+  "drifloon": [
+    "self-destruct",
+    "shadow-ball",
+    "hex",
+    "ominous-wind"
+  ],
+  "drifblim": [
+    "phantom-force",
+    "shadow-ball",
+    "hex",
+    "ominous-wind"
+  ],
+  "buneary": [
+    "double-edge",
+    "jump-kick",
+    "headbutt",
+    "dizzy-punch"
+  ],
+  "lopunny": [
+    "jump-kick",
+    "pound",
+    "quick-attack",
+    "mach-punch"
+  ],
+  "mismagius": [
+    "phantom-force",
+    "power-gem",
+    "mystical-fire",
+    "shadow-sneak"
+  ],
+  "honchkrow": [
+    "foul-play",
+    "sucker-punch",
+    "night-slash",
+    "dark-pulse"
+  ],
+  "glameow": [
+    "double-edge",
+    "slash",
+    "play-rough",
+    "tackle"
+  ],
+  "purugly": [
+    "double-edge",
+    "body-slam",
+    "play-rough",
+    "slash"
+  ],
+  "chingling": [
+    "last-resort",
+    "extrasensory",
+    "uproar",
+    "confusion"
+  ],
+  "stunky": [
+    "explosion",
+    "belch",
+    "sucker-punch",
+    "night-slash"
+  ],
+  "skuntank": [
+    "explosion",
+    "belch",
+    "flamethrower",
+    "sucker-punch"
+  ],
+  "bronzor": [
+    "future-sight",
+    "extrasensory",
+    "confusion",
+    "body-slam"
+  ],
+  "bronzong": [
+    "future-sight",
+    "extrasensory",
+    "confusion",
+    "weather-ball"
+  ],
+  "bonsly": [
+    "head-smash",
+    "double-edge",
+    "rock-slide",
+    "rock-throw"
+  ],
+  "mime-jr": [
+    "zen-headbutt",
+    "psybeam",
+    "confusion",
+    "pound"
+  ],
+  "happiny": [
+    "double-edge",
+    "covet",
+    "pound",
+    "tackle"
+  ],
+  "chatot": [
+    "hyper-voice",
+    "synchronoise",
+    "uproar",
+    "chatter"
+  ],
+  "spiritomb": [
+    "shadow-ball",
+    "dark-pulse",
+    "dream-eater",
+    "feint-attack"
+  ],
+  "gible": [
+    "dragon-rush",
+    "dragon-claw",
+    "dig",
+    "dragon-breath"
+  ],
+  "gabite": [
+    "dragon-rush",
+    "dragon-claw",
+    "dig",
+    "dragon-breath"
+  ],
+  "garchomp": [
+    "dragon-rush",
+    "dragon-claw",
+    "dig",
+    "dragon-breath"
+  ],
+  "munchlax": [
+    "body-slam",
+    "chip-away",
+    "high-horsepower",
+    "covet"
+  ],
+  "riolu": [
+    "aura-sphere",
+    "force-palm",
+    "rock-smash",
+    "vacuum-wave"
+  ],
+  "lucario": [
+    "aura-sphere",
+    "metal-claw",
+    "rock-smash",
+    "vacuum-wave"
+  ],
+  "hippopotas": [
+    "earthquake",
+    "double-edge",
+    "dig",
+    "mud-bomb"
+  ],
+  "hippowdon": [
+    "earthquake",
+    "double-edge",
+    "dig",
+    "mud-bomb"
+  ],
+  "skorupi": [
+    "x-scissor",
+    "cross-poison",
+    "venoshock",
+    "fell-stinger"
+  ],
+  "drapion": [
+    "night-slash",
+    "bite",
+    "venoshock",
+    "knock-off"
+  ],
+  "croagunk": [
+    "sludge-bomb",
+    "poison-jab",
+    "venoshock",
+    "earth-power"
+  ],
+  "toxicroak": [
+    "sludge-bomb",
+    "poison-jab",
+    "venoshock",
+    "earth-power"
+  ],
+  "carnivine": [
+    "power-whip",
+    "leaf-tornado",
+    "crunch",
+    "vine-whip"
+  ],
+  "finneon": [
+    "water-pulse",
+    "bubble",
+    "bounce",
+    "water-gun"
+  ],
+  "lumineon": [
+    "water-pulse",
+    "water-gun",
+    "bubble",
+    "bounce"
+  ],
+  "mantyke": [
+    "hydro-pump",
+    "double-edge",
+    "bounce",
+    "air-slash"
+  ],
+  "snover": [
+    "wood-hammer",
+    "blizzard",
+    "icicle-crash",
+    "powder-snow"
+  ],
+  "abomasnow": [
+    "wood-hammer",
+    "blizzard",
+    "ice-punch",
+    "icicle-crash"
+  ],
+  "weavile": [
+    "assurance",
+    "feint-attack",
+    "slash",
+    "ice-shard"
+  ],
+  "magnezone": [
+    "flash-cannon",
+    "tri-attack",
+    "magnet-bomb",
+    "spark"
+  ],
+  "lickilicky": [
+    "double-edge",
+    "power-whip",
+    "slam",
+    "chip-away"
+  ],
+  "rhyperior": [
+    "rock-wrecker",
+    "earthquake",
+    "stone-edge",
+    "hammer-arm"
+  ],
+  "tangrowth": [
+    "giga-drain",
+    "slam",
+    "vine-whip",
+    "mega-drain"
+  ],
+  "electivire": [
+    "giga-impact",
+    "thunder",
+    "thunderbolt",
+    "discharge"
+  ],
+  "magmortar": [
+    "fire-blast",
+    "flamethrower",
+    "lava-plume",
+    "fire-punch"
+  ],
+  "togekiss": [
+    "sky-attack",
+    "last-resort",
+    "double-edge",
+    "air-slash"
+  ],
+  "yanmega": [
+    "bug-buzz",
+    "air-slash",
+    "wing-attack",
+    "uproar"
+  ],
+  "leafeon": [
+    "double-edge",
+    "take-down",
+    "razor-leaf",
+    "leafage"
+  ],
+  "glaceon": [
+    "double-edge",
+    "take-down",
+    "icy-wind",
+    "powder-snow"
+  ],
+  "gliscor": [
+    "poison-jab",
+    "slash",
+    "mud-bomb",
+    "thunder-fang"
+  ],
+  "mamoswine": [
+    "ice-fang",
+    "mud-bomb",
+    "take-down",
+    "powder-snow"
+  ],
+  "porygon-z": [
+    "double-edge",
+    "tri-attack",
+    "tackle",
+    "discharge"
+  ],
+  "gallade": [
+    "future-sight",
+    "dream-eater",
+    "psychic",
+    "sacred-sword"
+  ],
+  "probopass": [
+    "power-gem",
+    "magnet-bomb",
+    "tri-attack",
+    "rock-slide"
+  ],
+  "dusknoir": [
+    "shadow-punch",
+    "fire-punch",
+    "ice-punch",
+    "thunder-punch"
+  ],
+  "froslass": [
+    "hex",
+    "ice-fang",
+    "icicle-crash",
+    "ominous-wind"
+  ],
+  "rotom": [
+    "discharge",
+    "hex",
+    "uproar",
+    "ominous-wind"
+  ],
+  "uxie": [
+    "future-sight",
+    "psychic",
+    "extrasensory",
+    "confusion"
+  ],
+  "mesprit": [
+    "future-sight",
+    "psychic",
+    "extrasensory",
+    "confusion"
+  ],
+  "azelf": [
+    "explosion",
+    "future-sight",
+    "last-resort",
+    "psychic"
+  ],
+  "dialga": [
+    "roar-of-time",
+    "iron-tail",
+    "flash-cannon",
+    "dragon-claw"
+  ],
+  "palkia": [
+    "hydro-pump",
+    "spacial-rend",
+    "aqua-tail",
+    "water-pulse"
+  ],
+  "heatran": [
+    "magma-storm",
+    "heat-wave",
+    "iron-head",
+    "lava-plume"
+  ],
+  "regigigas": [
+    "giga-impact",
+    "dizzy-punch",
+    "facade",
+    "mega-punch"
+  ],
+  "giratina-altered": [
+    "shadow-force",
+    "dragon-claw",
+    "ominous-wind",
+    "dragon-breath"
+  ],
+  "cresselia": [
+    "future-sight",
+    "psychic",
+    "psycho-cut",
+    "moonblast"
+  ],
+  "phione": [
+    "dive",
+    "blizzard",
+    "moonblast",
+    "bubble-beam"
+  ],
+  "manaphy": [
+    "dive",
+    "moonblast",
+    "bubble-beam",
+    "water-pulse"
+  ],
+  "darkrai": [
+    "dark-pulse",
+    "blizzard",
+    "dream-eater",
+    "sucker-punch"
+  ],
+  "shaymin-land": [
+    "energy-ball",
+    "magical-leaf",
+    "play-rough",
+    "leafage"
+  ],
+  "arceus": [
+    "hyper-beam",
+    "judgment",
+    "future-sight",
+    "hyper-voice"
+  ],
+  "victini": [
+    "v-create",
+    "overheat",
+    "flare-blitz",
+    "searing-shot"
+  ],
+  "snivy": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "leaf-tornado"
+  ],
+  "servine": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "leaf-tornado"
+  ],
+  "serperior": [
+    "leaf-storm",
+    "leaf-blade",
+    "giga-drain",
+    "leaf-tornado"
+  ],
+  "tepig": [
+    "head-smash",
+    "flare-blitz",
+    "flamethrower",
+    "take-down"
+  ],
+  "pignite": [
+    "head-smash",
+    "flare-blitz",
+    "flamethrower",
+    "take-down"
+  ],
+  "emboar": [
+    "blast-burn",
+    "head-smash",
+    "flare-blitz",
+    "flamethrower"
+  ],
+  "oshawott": [
+    "hydro-pump",
+    "aqua-tail",
+    "razor-shell",
+    "water-pulse"
+  ],
+  "dewott": [
+    "hydro-pump",
+    "aqua-tail",
+    "razor-shell",
+    "water-pulse"
+  ],
+  "samurott": [
+    "megahorn",
+    "aqua-tail",
+    "razor-shell",
+    "slash"
+  ],
+  "patrat": [
+    "hyper-fang",
+    "slam",
+    "tackle",
+    "crunch"
+  ],
+  "watchog": [
+    "hyper-fang",
+    "tackle",
+    "crunch",
+    "bite"
+  ],
+  "lillipup": [
+    "giga-impact",
+    "last-resort",
+    "take-down",
+    "retaliate"
+  ],
+  "herdier": [
+    "giga-impact",
+    "last-resort",
+    "take-down",
+    "retaliate"
+  ],
+  "stoutland": [
+    "giga-impact",
+    "last-resort",
+    "take-down",
+    "retaliate"
+  ],
+  "purrloin": [
+    "sucker-punch",
+    "night-slash",
+    "play-rough",
+    "assurance"
+  ],
+  "liepard": [
+    "sucker-punch",
+    "night-slash",
+    "play-rough",
+    "assurance"
+  ],
+  "pansage": [
+    "seed-bomb",
+    "vine-whip",
+    "crunch",
+    "bite"
+  ],
+  "simisage": [
+    "giga-impact",
+    "seed-bomb",
+    "energy-ball",
+    "focus-blast"
+  ],
+  "pansear": [
+    "fire-blast",
+    "incinerate",
+    "flame-burst",
+    "crunch"
+  ],
+  "simisear": [
+    "fire-blast",
+    "flame-burst",
+    "flamethrower",
+    "focus-blast"
+  ],
+  "panpour": [
+    "scald",
+    "blizzard",
+    "brine",
+    "crunch"
+  ],
+  "simipour": [
+    "giga-impact",
+    "scald",
+    "focus-blast",
+    "dive"
+  ],
+  "munna": [
+    "synchronoise",
+    "dream-eater",
+    "psychic",
+    "zen-headbutt"
+  ],
+  "musharna": [
+    "future-sight",
+    "dream-eater",
+    "psychic",
+    "zen-headbutt"
+  ],
+  "pidove": [
+    "sky-attack",
+    "razor-wind",
+    "air-slash",
+    "air-cutter"
+  ],
+  "tranquill": [
+    "sky-attack",
+    "razor-wind",
+    "air-slash",
+    "air-cutter"
+  ],
+  "unfezant": [
+    "sky-attack",
+    "brave-bird",
+    "razor-wind",
+    "air-slash"
+  ],
+  "blitzle": [
+    "thrash",
+    "wild-charge",
+    "discharge",
+    "shock-wave"
+  ],
+  "zebstrika": [
+    "thrash",
+    "wild-charge",
+    "discharge",
+    "shock-wave"
+  ],
+  "roggenrola": [
+    "explosion",
+    "stone-edge",
+    "rock-slide",
+    "smack-down"
+  ],
+  "boldore": [
+    "explosion",
+    "power-gem",
+    "stone-edge",
+    "rock-slide"
+  ],
+  "gigalith": [
+    "explosion",
+    "power-gem",
+    "stone-edge",
+    "rock-slide"
+  ],
+  "woobat": [
+    "future-sight",
+    "psychic",
+    "air-slash",
+    "confusion"
+  ],
+  "swoobat": [
+    "future-sight",
+    "psychic",
+    "air-slash",
+    "confusion"
+  ],
+  "drilbur": [
+    "earthquake",
+    "dig",
+    "drill-run",
+    "crush-claw"
+  ],
+  "excadrill": [
+    "earthquake",
+    "dig",
+    "drill-run",
+    "metal-claw"
+  ],
+  "audino": [
+    "double-edge",
+    "hyper-voice",
+    "take-down",
+    "secret-power"
+  ],
+  "timburr": [
+    "focus-punch",
+    "superpower",
+    "hammer-arm",
+    "dynamic-punch"
+  ],
+  "gurdurr": [
+    "focus-punch",
+    "superpower",
+    "hammer-arm",
+    "dynamic-punch"
+  ],
+  "conkeldurr": [
+    "focus-punch",
+    "superpower",
+    "hammer-arm",
+    "dynamic-punch"
+  ],
+  "tympole": [
+    "hydro-pump",
+    "muddy-water",
+    "bubble-beam",
+    "uproar"
+  ],
+  "palpitoad": [
+    "hydro-pump",
+    "muddy-water",
+    "bubble-beam",
+    "uproar"
+  ],
+  "seismitoad": [
+    "hydro-pump",
+    "muddy-water",
+    "drain-punch",
+    "bubble-beam"
+  ],
+  "throh": [
+    "superpower",
+    "brick-break",
+    "vital-throw",
+    "circle-throw"
+  ],
+  "sawk": [
+    "close-combat",
+    "brick-break",
+    "low-sweep",
+    "rock-smash"
+  ],
+  "sewaddle": [
+    "bug-buzz",
+    "dream-eater",
+    "bug-bite",
+    "razor-leaf"
+  ],
+  "swadloon": [
+    "bug-buzz",
+    "bug-bite",
+    "razor-leaf",
+    "struggle-bug"
+  ],
+  "leavanny": [
+    "leaf-storm",
+    "leaf-blade",
+    "x-scissor",
+    "razor-leaf"
+  ],
+  "venipede": [
+    "double-edge",
+    "venoshock",
+    "steamroller",
+    "take-down"
+  ],
+  "whirlipede": [
+    "double-edge",
+    "venoshock",
+    "steamroller",
+    "take-down"
+  ],
+  "scolipede": [
+    "double-edge",
+    "venoshock",
+    "steamroller",
+    "take-down"
+  ],
+  "cottonee": [
+    "solar-beam",
+    "energy-ball",
+    "giga-drain",
+    "razor-leaf"
+  ],
+  "whimsicott": [
+    "solar-beam",
+    "energy-ball",
+    "giga-drain",
+    "razor-leaf"
+  ],
+  "petilil": [
+    "energy-ball",
+    "giga-drain",
+    "magical-leaf",
+    "leafage"
+  ],
+  "lilligant": [
+    "leaf-storm",
+    "petal-dance",
+    "energy-ball",
+    "giga-drain"
+  ],
+  "basculin-red-striped": [
+    "head-smash",
+    "wave-crash",
+    "thrash",
+    "double-edge"
+  ],
+  "sandile": [
+    "earthquake",
+    "foul-play",
+    "thrash",
+    "dig"
+  ],
+  "krokorok": [
+    "earthquake",
+    "foul-play",
+    "thrash",
+    "dig"
+  ],
+  "krookodile": [
+    "earthquake",
+    "foul-play",
+    "thrash",
+    "outrage"
+  ],
+  "darumaka": [
+    "flare-blitz",
+    "thrash",
+    "superpower",
+    "fire-punch"
+  ],
+  "darmanitan-standard": [
+    "flare-blitz",
+    "thrash",
+    "superpower",
+    "hammer-arm"
+  ],
+  "maractus": [
+    "solar-beam",
+    "petal-blizzard",
+    "giga-drain",
+    "needle-arm"
+  ],
+  "dwebble": [
+    "rock-wrecker",
+    "x-scissor",
+    "rock-slide",
+    "bug-bite"
+  ],
+  "crustle": [
+    "rock-wrecker",
+    "x-scissor",
+    "rock-slide",
+    "smack-down"
+  ],
+  "scraggy": [
+    "focus-punch",
+    "high-jump-kick",
+    "head-smash",
+    "crunch"
+  ],
+  "scrafty": [
+    "focus-punch",
+    "high-jump-kick",
+    "head-smash",
+    "crunch"
+  ],
+  "sigilyph": [
+    "sky-attack",
+    "synchronoise",
+    "psychic",
+    "air-slash"
+  ],
+  "yamask": [
+    "shadow-ball",
+    "hex",
+    "ominous-wind",
+    "dark-pulse"
+  ],
+  "cofagrigus": [
+    "shadow-claw",
+    "shadow-ball",
+    "hex",
+    "ominous-wind"
+  ],
+  "tirtouga": [
+    "hydro-pump",
+    "aqua-tail",
+    "rock-slide",
+    "ancient-power"
+  ],
+  "carracosta": [
+    "hydro-pump",
+    "aqua-tail",
+    "rock-slide",
+    "ancient-power"
+  ],
+  "archen": [
+    "thrash",
+    "wing-attack",
+    "rock-slide",
+    "ancient-power"
+  ],
+  "archeops": [
+    "thrash",
+    "wing-attack",
+    "rock-slide",
+    "ancient-power"
+  ],
+  "trubbish": [
+    "explosion",
+    "belch",
+    "gunk-shot",
+    "sludge-bomb"
+  ],
+  "garbodor": [
+    "belch",
+    "sludge-bomb",
+    "take-down",
+    "sludge"
+  ],
+  "zorua": [
+    "foul-play",
+    "night-daze",
+    "knock-off",
+    "feint-attack"
+  ],
+  "zoroark": [
+    "night-slash",
+    "night-daze",
+    "knock-off",
+    "u-turn"
+  ],
+  "minccino": [
+    "last-resort",
+    "hyper-voice",
+    "slam",
+    "swift"
+  ],
+  "cinccino": [
+    "double-edge",
+    "facade",
+    "pound",
+    "alluring-voice"
+  ],
+  "gothita": [
+    "future-sight",
+    "psychic",
+    "psyshock",
+    "psybeam"
+  ],
+  "gothorita": [
+    "future-sight",
+    "psyshock",
+    "psybeam",
+    "confusion"
+  ],
+  "gothitelle": [
+    "future-sight",
+    "psychic",
+    "psyshock",
+    "psybeam"
+  ],
+  "solosis": [
+    "future-sight",
+    "psychic",
+    "psyshock",
+    "psybeam"
+  ],
+  "duosion": [
+    "psychic",
+    "psyshock",
+    "psybeam",
+    "confusion"
+  ],
+  "reuniclus": [
+    "hammer-arm",
+    "psychic",
+    "psyshock",
+    "psybeam"
+  ],
+  "ducklett": [
+    "brave-bird",
+    "hurricane",
+    "air-slash",
+    "wing-attack"
+  ],
+  "swanna": [
+    "brave-bird",
+    "hurricane",
+    "wing-attack",
+    "air-slash"
+  ],
+  "vanillite": [
+    "blizzard",
+    "ice-beam",
+    "uproar",
+    "avalanche"
+  ],
+  "vanillish": [
+    "blizzard",
+    "ice-beam",
+    "uproar",
+    "avalanche"
+  ],
+  "vanilluxe": [
+    "blizzard",
+    "icicle-crash",
+    "ice-beam",
+    "freeze-dry"
+  ],
+  "deerling": [
+    "double-edge",
+    "solar-beam",
+    "energy-ball",
+    "take-down"
+  ],
+  "sawsbuck": [
+    "double-edge",
+    "megahorn",
+    "horn-leech",
+    "energy-ball"
+  ],
+  "emolga": [
+    "discharge",
+    "air-slash",
+    "volt-switch",
+    "spark"
+  ],
+  "karrablast": [
+    "double-edge",
+    "bug-buzz",
+    "x-scissor",
+    "take-down"
+  ],
+  "escavalier": [
+    "double-edge",
+    "take-down",
+    "fell-stinger",
+    "fury-cutter"
+  ],
+  "foongus": [
+    "solar-beam",
+    "giga-drain",
+    "body-slam",
+    "clear-smog"
+  ],
+  "amoonguss": [
+    "solar-beam",
+    "giga-drain",
+    "body-slam",
+    "clear-smog"
+  ],
+  "frillish": [
+    "water-spout",
+    "hydro-pump",
+    "shadow-ball",
+    "water-pulse"
+  ],
+  "jellicent": [
+    "hydro-pump",
+    "shadow-ball",
+    "bubble-beam",
+    "water-pulse"
+  ],
+  "alomomola": [
+    "brine",
+    "water-pulse",
+    "aqua-jet",
+    "wake-up-slap"
+  ],
+  "joltik": [
+    "bug-buzz",
+    "discharge",
+    "signal-beam",
+    "bug-bite"
+  ],
+  "galvantula": [
+    "bug-buzz",
+    "discharge",
+    "bug-bite",
+    "signal-beam"
+  ],
+  "ferroseed": [
+    "self-destruct",
+    "explosion",
+    "flash-cannon",
+    "iron-head"
+  ],
+  "ferrothorn": [
+    "power-whip",
+    "self-destruct",
+    "explosion",
+    "rock-climb"
+  ],
+  "klink": [
+    "hyper-beam",
+    "zap-cannon",
+    "mirror-shot",
+    "discharge"
+  ],
+  "klang": [
+    "hyper-beam",
+    "zap-cannon",
+    "mirror-shot",
+    "discharge"
+  ],
+  "klinklang": [
+    "hyper-beam",
+    "zap-cannon",
+    "mirror-shot",
+    "discharge"
+  ],
+  "tynamo": [
+    "spark",
+    "charge-beam",
+    "tera-blast",
+    "knock-off"
+  ],
+  "eelektrik": [
+    "zap-cannon",
+    "thrash",
+    "thunderbolt",
+    "wild-charge"
+  ],
+  "eelektross": [
+    "zap-cannon",
+    "thrash",
+    "wild-charge",
+    "discharge"
+  ],
+  "elgyem": [
+    "synchronoise",
+    "psychic",
+    "zen-headbutt",
+    "confusion"
+  ],
+  "beheeyem": [
+    "synchronoise",
+    "zen-headbutt",
+    "confusion",
+    "psybeam"
+  ],
+  "litwick": [
+    "overheat",
+    "inferno",
+    "shadow-ball",
+    "flame-burst"
+  ],
+  "lampent": [
+    "overheat",
+    "inferno",
+    "shadow-ball",
+    "flame-burst"
+  ],
+  "chandelure": [
+    "overheat",
+    "inferno",
+    "shadow-ball",
+    "flame-burst"
+  ],
+  "axew": [
+    "dragon-pulse",
+    "dragon-claw",
+    "breaking-swipe",
+    "crunch"
+  ],
+  "fraxure": [
+    "dragon-pulse",
+    "dragon-claw",
+    "breaking-swipe",
+    "crunch"
+  ],
+  "haxorus": [
+    "dragon-pulse",
+    "dragon-claw",
+    "breaking-swipe",
+    "crunch"
+  ],
+  "cubchoo": [
+    "blizzard",
+    "thrash",
+    "icy-wind",
+    "frost-breath"
+  ],
+  "beartic": [
+    "icicle-crash",
+    "thrash",
+    "icy-wind",
+    "frost-breath"
+  ],
+  "cryogonal": [
+    "ice-beam",
+    "freeze-dry",
+    "aurora-beam",
+    "icy-wind"
+  ],
+  "shelmet": [
+    "bug-buzz",
+    "body-slam",
+    "struggle-bug",
+    "giga-drain"
+  ],
+  "accelgor": [
+    "body-slam",
+    "struggle-bug",
+    "giga-drain",
+    "swift"
+  ],
+  "stunfisk": [
+    "discharge",
+    "mud-shot",
+    "mud-bomb",
+    "muddy-water"
+  ],
+  "mienfoo": [
+    "high-jump-kick",
+    "jump-kick",
+    "aura-sphere",
+    "drain-punch"
+  ],
+  "mienshao": [
+    "high-jump-kick",
+    "jump-kick",
+    "aura-sphere",
+    "drain-punch"
+  ],
+  "druddigon": [
+    "outrage",
+    "superpower",
+    "dragon-claw",
+    "dragon-tail"
+  ],
+  "golett": [
+    "earthquake",
+    "phantom-force",
+    "shadow-ball",
+    "stomping-tantrum"
+  ],
+  "golurk": [
+    "high-horsepower",
+    "earthquake",
+    "phantom-force",
+    "shadow-ball"
+  ],
+  "pawniard": [
+    "iron-head",
+    "night-slash",
+    "feint-attack",
+    "assurance"
+  ],
+  "bisharp": [
+    "iron-head",
+    "night-slash",
+    "metal-claw",
+    "feint-attack"
+  ],
+  "bouffalant": [
+    "giga-impact",
+    "head-charge",
+    "thrash",
+    "megahorn"
+  ],
+  "rufflet": [
+    "thrash",
+    "brave-bird",
+    "crush-claw",
+    "air-slash"
+  ],
+  "braviary": [
+    "sky-attack",
+    "thrash",
+    "superpower",
+    "wing-attack"
+  ],
+  "vullaby": [
+    "dark-pulse",
+    "air-slash",
+    "pluck",
+    "knock-off"
+  ],
+  "mandibuzz": [
+    "sky-attack",
+    "dark-pulse",
+    "pluck",
+    "air-slash"
+  ],
+  "heatmor": [
+    "inferno",
+    "fire-lash",
+    "incinerate",
+    "flame-burst"
+  ],
+  "durant": [
+    "x-scissor",
+    "iron-head",
+    "bug-bite",
+    "metal-claw"
+  ],
+  "deino": [
+    "outrage",
+    "dragon-rush",
+    "dragon-pulse",
+    "crunch"
+  ],
+  "zweilous": [
+    "dragon-rush",
+    "dragon-pulse",
+    "crunch",
+    "bite"
+  ],
+  "hydreigon": [
+    "dragon-rush",
+    "dragon-pulse",
+    "crunch",
+    "bite"
+  ],
+  "larvesta": [
+    "flare-blitz",
+    "double-edge",
+    "bug-buzz",
+    "leech-life"
+  ],
+  "volcarona": [
+    "flare-blitz",
+    "thrash",
+    "double-edge",
+    "fiery-dance"
+  ],
+  "cobalion": [
+    "close-combat",
+    "sacred-sword",
+    "iron-head",
+    "aura-sphere"
+  ],
+  "terrakion": [
+    "close-combat",
+    "stone-edge",
+    "sacred-sword",
+    "aura-sphere"
+  ],
+  "virizion": [
+    "close-combat",
+    "sacred-sword",
+    "leaf-blade",
+    "aura-sphere"
+  ],
+  "tornadus-incarnate": [
+    "hurricane",
+    "thrash",
+    "air-slash",
+    "hammer-arm"
+  ],
+  "thundurus-incarnate": [
+    "discharge",
+    "hammer-arm",
+    "spark",
+    "volt-switch"
+  ],
+  "reshiram": [
+    "blue-flare",
+    "outrage",
+    "fire-blast",
+    "fusion-flare"
+  ],
+  "zekrom": [
+    "bolt-strike",
+    "outrage",
+    "thunder",
+    "fusion-bolt"
+  ],
+  "landorus-incarnate": [
+    "earth-power",
+    "hammer-arm",
+    "stone-edge",
+    "bulldoze"
+  ],
+  "kyurem": [
+    "outrage",
+    "blizzard",
+    "ice-beam",
+    "freeze-dry"
+  ],
+  "keldeo-ordinary": [
+    "close-combat",
+    "hydro-pump",
+    "secret-sword",
+    "sacred-sword"
+  ],
+  "meloetta-aria": [
+    "close-combat",
+    "psychic",
+    "hyper-voice",
+    "round"
+  ],
+  "genesect": [
+    "self-destruct",
+    "techno-blast",
+    "bug-buzz",
+    "zap-cannon"
+  ],
+  "chespin": [
+    "wood-hammer",
+    "seed-bomb",
+    "vine-whip",
+    "take-down"
+  ],
+  "quilladin": [
+    "wood-hammer",
+    "needle-arm",
+    "seed-bomb",
+    "vine-whip"
+  ],
+  "chesnaught": [
+    "wood-hammer",
+    "hammer-arm",
+    "seed-bomb",
+    "needle-arm"
+  ],
+  "fennekin": [
+    "fire-blast",
+    "flamethrower",
+    "burning-jealousy",
+    "psychic"
+  ],
+  "braixen": [
+    "fire-blast",
+    "flamethrower",
+    "psychic",
+    "ember"
+  ],
+  "delphox": [
+    "future-sight",
+    "mystical-fire",
+    "flamethrower",
+    "psychic"
+  ],
+  "froakie": [
+    "hydro-pump",
+    "water-pulse",
+    "bounce",
+    "water-gun"
+  ],
+  "frogadier": [
+    "hydro-pump",
+    "water-pulse",
+    "water-gun",
+    "bubble"
+  ],
+  "greninja": [
+    "night-slash",
+    "water-pulse",
+    "feint-attack",
+    "water-gun"
+  ],
+  "bunnelby": [
+    "take-down",
+    "earthquake",
+    "tackle",
+    "bounce"
+  ],
+  "diggersby": [
+    "earthquake",
+    "take-down",
+    "dig",
+    "mud-shot"
+  ],
+  "fletchling": [
+    "fly",
+    "razor-wind",
+    "air-slash",
+    "aerial-ace"
+  ],
+  "fletchinder": [
+    "fly",
+    "flame-charge",
+    "aerial-ace",
+    "ember"
+  ],
+  "talonflame": [
+    "flare-blitz",
+    "flame-charge",
+    "aerial-ace",
+    "ember"
+  ],
+  "scatterbug": [
+    "bug-bite",
+    "tera-blast",
+    "pounce",
+    "struggle-bug"
+  ],
+  "spewpa": [
+    "bug-bite",
+    "tera-blast",
+    "pounce",
+    "struggle-bug"
+  ],
+  "vivillon": [
+    "hurricane",
+    "bug-buzz",
+    "struggle-bug",
+    "gust"
+  ],
+  "litleo": [
+    "overheat",
+    "flamethrower",
+    "hyper-voice",
+    "take-down"
+  ],
+  "pyroar": [
+    "hyper-beam",
+    "overheat",
+    "flamethrower",
+    "hyper-voice"
+  ],
+  "flabebe": [
+    "moonblast",
+    "petal-dance",
+    "solar-beam",
+    "alluring-voice"
+  ],
+  "floette": [
+    "moonblast",
+    "petal-dance",
+    "solar-beam",
+    "alluring-voice"
+  ],
+  "florges": [
+    "solar-beam",
+    "petal-dance",
+    "moonblast",
+    "petal-blizzard"
+  ],
+  "skiddo": [
+    "double-edge",
+    "leaf-blade",
+    "seed-bomb",
+    "horn-leech"
+  ],
+  "gogoat": [
+    "double-edge",
+    "earthquake",
+    "leaf-blade",
+    "seed-bomb"
+  ],
+  "pancham": [
+    "sky-uppercut",
+    "vital-throw",
+    "low-sweep",
+    "circle-throw"
+  ],
+  "pangoro": [
+    "night-slash",
+    "sky-uppercut",
+    "crunch",
+    "vital-throw"
+  ],
+  "furfrou": [
+    "take-down",
+    "headbutt",
+    "retaliate",
+    "tackle"
+  ],
+  "espurr": [
+    "psyshock",
+    "psybeam",
+    "confusion",
+    "dark-pulse"
+  ],
+  "meowstic-male": [
+    "psyshock",
+    "psybeam",
+    "confusion",
+    "sucker-punch"
+  ],
+  "honedge": [
+    "iron-head",
+    "sacred-sword",
+    "shadow-sneak",
+    "brick-break"
+  ],
+  "doublade": [
+    "iron-head",
+    "sacred-sword",
+    "shadow-sneak",
+    "brick-break"
+  ],
+  "aegislash-shield": [
+    "head-smash",
+    "iron-head",
+    "sacred-sword",
+    "slash"
+  ],
+  "spritzee": [
+    "moonblast",
+    "psychic",
+    "draining-kiss",
+    "fairy-wind"
+  ],
+  "aromatisse": [
+    "moonblast",
+    "psychic",
+    "fairy-wind",
+    "draining-kiss"
+  ],
+  "swirlix": [
+    "play-rough",
+    "energy-ball",
+    "draining-kiss",
+    "fairy-wind"
+  ],
+  "slurpuff": [
+    "play-rough",
+    "energy-ball",
+    "fairy-wind",
+    "draining-kiss"
+  ],
+  "inkay": [
+    "foul-play",
+    "superpower",
+    "psybeam",
+    "night-slash"
+  ],
+  "malamar": [
+    "foul-play",
+    "superpower",
+    "psybeam",
+    "night-slash"
+  ],
+  "binacle": [
+    "razor-shell",
+    "cross-chop",
+    "ancient-power",
+    "water-gun"
+  ],
+  "barbaracle": [
+    "skull-bash",
+    "stone-edge",
+    "razor-shell",
+    "cross-chop"
+  ],
+  "skrelp": [
+    "hydro-pump",
+    "sludge-bomb",
+    "aqua-tail",
+    "water-pulse"
+  ],
+  "dragalge": [
+    "sludge-bomb",
+    "dragon-pulse",
+    "hydro-pump",
+    "dragon-tail"
+  ],
+  "clauncher": [
+    "crabhammer",
+    "muddy-water",
+    "blizzard",
+    "water-pulse"
+  ],
+  "clawitzer": [
+    "muddy-water",
+    "dragon-pulse",
+    "dark-pulse",
+    "bubble-beam"
+  ],
+  "helioptile": [
+    "thunder",
+    "thunderbolt",
+    "razor-wind",
+    "volt-switch"
+  ],
+  "heliolisk": [
+    "thunder",
+    "thunderbolt",
+    "razor-wind",
+    "discharge"
+  ],
+  "tyrunt": [
+    "thrash",
+    "dragon-claw",
+    "earthquake",
+    "rock-slide"
+  ],
+  "tyrantrum": [
+    "head-smash",
+    "giga-impact",
+    "thrash",
+    "dragon-claw"
+  ],
+  "amaura": [
+    "hyper-beam",
+    "blizzard",
+    "ice-beam",
+    "ancient-power"
+  ],
+  "aurorus": [
+    "hyper-beam",
+    "blizzard",
+    "ice-beam",
+    "ancient-power"
+  ],
+  "sylveon": [
+    "double-edge",
+    "take-down",
+    "disarming-voice",
+    "fairy-wind"
+  ],
+  "hawlucha": [
+    "high-jump-kick",
+    "flying-press",
+    "bounce",
+    "wing-attack"
+  ],
+  "dedenne": [
+    "thunder",
+    "play-rough",
+    "discharge",
+    "volt-switch"
+  ],
+  "carbink": [
+    "stone-edge",
+    "moonblast",
+    "power-gem",
+    "rock-slide"
+  ],
+  "goomy": [
+    "dragon-pulse",
+    "hydro-pump",
+    "dragon-breath",
+    "muddy-water"
+  ],
+  "sliggoo": [
+    "dragon-pulse",
+    "dragon-breath",
+    "blizzard",
+    "muddy-water"
+  ],
+  "goodra": [
+    "aqua-tail",
+    "dragon-breath",
+    "muddy-water",
+    "body-slam"
+  ],
+  "klefki": [
+    "last-resort",
+    "play-rough",
+    "flash-cannon",
+    "foul-play"
+  ],
+  "phantump": [
+    "wood-hammer",
+    "phantom-force",
+    "horn-leech",
+    "hex"
+  ],
+  "trevenant": [
+    "wood-hammer",
+    "shadow-claw",
+    "phantom-force",
+    "horn-leech"
+  ],
+  "pumpkaboo-average": [
+    "seed-bomb",
+    "shadow-ball",
+    "razor-leaf",
+    "shadow-sneak"
+  ],
+  "gourgeist-average": [
+    "explosion",
+    "phantom-force",
+    "moonblast",
+    "seed-bomb"
+  ],
+  "bergmite": [
+    "blizzard",
+    "ice-fang",
+    "icy-wind",
+    "avalanche"
+  ],
+  "avalugg": [
+    "body-slam",
+    "ice-fang",
+    "icy-wind",
+    "avalanche"
+  ],
+  "noibat": [
+    "hurricane",
+    "air-slash",
+    "wing-attack",
+    "air-cutter"
+  ],
+  "noivern": [
+    "dragon-pulse",
+    "hurricane",
+    "air-slash",
+    "wing-attack"
+  ],
+  "xerneas": [
+    "moonblast",
+    "close-combat",
+    "outrage",
+    "megahorn"
+  ],
+  "yveltal": [
+    "hurricane",
+    "foul-play",
+    "focus-blast",
+    "dark-pulse"
+  ],
+  "zygarde-50": [
+    "core-enforcer",
+    "thousand-arrows",
+    "thousand-waves",
+    "earthquake"
+  ],
+  "diancie": [
+    "diamond-storm",
+    "stone-edge",
+    "moonblast",
+    "power-gem"
+  ],
+  "hoopa": [
+    "phantom-force",
+    "psychic",
+    "shadow-ball",
+    "zen-headbutt"
+  ],
+  "volcanion": [
+    "steam-eruption",
+    "overheat",
+    "explosion",
+    "flare-blitz"
+  ],
+  "rowlet": [
+    "brave-bird",
+    "leaf-blade",
+    "pluck",
+    "gust"
+  ],
+  "dartrix": [
+    "brave-bird",
+    "leaf-blade",
+    "pluck",
+    "gust"
+  ],
+  "decidueye": [
+    "leaf-storm",
+    "phantom-force",
+    "spirit-shackle",
+    "u-turn"
+  ],
+  "litten": [
+    "flare-blitz",
+    "thrash",
+    "flamethrower",
+    "fire-fang"
+  ],
+  "torracat": [
+    "flare-blitz",
+    "thrash",
+    "flamethrower",
+    "fire-fang"
+  ],
+  "incineroar": [
+    "flare-blitz",
+    "darkest-lariat",
+    "thrash",
+    "cross-chop"
+  ],
+  "popplio": [
+    "hydro-pump",
+    "moonblast",
+    "bubble-beam",
+    "hyper-voice"
+  ],
+  "brionne": [
+    "hydro-pump",
+    "moonblast",
+    "bubble-beam",
+    "hyper-voice"
+  ],
+  "primarina": [
+    "sparkling-aria",
+    "hydro-pump",
+    "moonblast",
+    "bubble-beam"
+  ],
+  "pikipek": [
+    "hyper-voice",
+    "drill-peck",
+    "air-slash",
+    "pluck"
+  ],
+  "trumbeak": [
+    "hyper-voice",
+    "drill-peck",
+    "air-slash",
+    "pluck"
+  ],
+  "toucannon": [
+    "beak-blast",
+    "hyper-voice",
+    "drill-peck",
+    "pluck"
+  ],
+  "yungoos": [
+    "thrash",
+    "take-down",
+    "hyper-fang",
+    "tackle"
+  ],
+  "gumshoos": [
+    "thrash",
+    "take-down",
+    "hyper-fang",
+    "tackle"
+  ],
+  "grubbin": [
+    "x-scissor",
+    "bug-bite",
+    "crunch",
+    "dig"
+  ],
+  "charjabug": [
+    "x-scissor",
+    "discharge",
+    "bug-bite",
+    "spark"
+  ],
+  "vikavolt": [
+    "thunderbolt",
+    "zap-cannon",
+    "discharge",
+    "bug-buzz"
+  ],
+  "crabrawler": [
+    "close-combat",
+    "dynamic-punch",
+    "brick-break",
+    "crabhammer"
+  ],
+  "crabominable": [
+    "close-combat",
+    "ice-hammer",
+    "ice-punch",
+    "dynamic-punch"
+  ],
+  "oricorio-baile": [
+    "hurricane",
+    "air-slash",
+    "air-cutter",
+    "revelation-dance"
+  ],
+  "cutiefly": [
+    "bug-buzz",
+    "dazzling-gleam",
+    "silver-wind",
+    "fairy-wind"
+  ],
+  "ribombee": [
+    "pollen-puff",
+    "bug-buzz",
+    "dazzling-gleam",
+    "alluring-voice"
+  ],
+  "rockruff": [
+    "stone-edge",
+    "rock-slide",
+    "rock-climb",
+    "rock-tomb"
+  ],
+  "lycanroc-midday": [
+    "rock-slide",
+    "sucker-punch",
+    "rock-climb",
+    "accelerock"
+  ],
+  "wishiwashi-solo": [
+    "hydro-pump",
+    "double-edge",
+    "aqua-tail",
+    "dive"
+  ],
+  "mareanie": [
+    "liquidation",
+    "poison-jab",
+    "blizzard",
+    "venoshock"
+  ],
+  "toxapex": [
+    "liquidation",
+    "poison-jab",
+    "blizzard",
+    "venoshock"
+  ],
+  "mudbray": [
+    "earthquake",
+    "superpower",
+    "high-horsepower",
+    "mega-kick"
+  ],
+  "mudsdale": [
+    "earthquake",
+    "superpower",
+    "high-horsepower",
+    "mega-kick"
+  ],
+  "dewpider": [
+    "liquidation",
+    "lunge",
+    "leech-life",
+    "bug-bite"
+  ],
+  "araquanid": [
+    "liquidation",
+    "lunge",
+    "leech-life",
+    "bug-bite"
+  ],
+  "fomantis": [
+    "solar-beam",
+    "leaf-blade",
+    "leafage",
+    "razor-leaf"
+  ],
+  "lurantis": [
+    "solar-beam",
+    "solar-blade",
+    "petal-blizzard",
+    "leaf-blade"
+  ],
+  "morelull": [
+    "moonblast",
+    "dazzling-gleam",
+    "giga-drain",
+    "dream-eater"
+  ],
+  "shiinotic": [
+    "moonblast",
+    "dazzling-gleam",
+    "giga-drain",
+    "dream-eater"
+  ],
+  "salandit": [
+    "flamethrower",
+    "flame-burst",
+    "venoshock",
+    "incinerate"
+  ],
+  "salazzle": [
+    "fire-lash",
+    "flame-burst",
+    "ember",
+    "knock-off"
+  ],
+  "stufful": [
+    "thrash",
+    "double-edge",
+    "superpower",
+    "hammer-arm"
+  ],
+  "bewear": [
+    "thrash",
+    "double-edge",
+    "superpower",
+    "hammer-arm"
+  ],
+  "bounsweet": [
+    "razor-leaf",
+    "magical-leaf",
+    "bounce",
+    "dazzling-gleam"
+  ],
+  "steenee": [
+    "leaf-storm",
+    "razor-leaf",
+    "magical-leaf",
+    "bounce"
+  ],
+  "tsareena": [
+    "power-whip",
+    "leaf-storm",
+    "trop-kick",
+    "razor-leaf"
+  ],
+  "comfey": [
+    "play-rough",
+    "petal-blizzard",
+    "draining-kiss",
+    "magical-leaf"
+  ],
+  "oranguru": [
+    "future-sight",
+    "psychic",
+    "body-slam",
+    "zen-headbutt"
+  ],
+  "passimian": [
+    "giga-impact",
+    "close-combat",
+    "thrash",
+    "double-edge"
+  ],
+  "wimpod": [
+    "bug-buzz",
+    "leech-life",
+    "struggle-bug",
+    "facade"
+  ],
+  "golisopod": [
+    "first-impression",
+    "liquidation",
+    "razor-shell",
+    "struggle-bug"
+  ],
+  "sandygast": [
+    "earth-power",
+    "shadow-ball",
+    "bulldoze",
+    "giga-drain"
+  ],
+  "palossand": [
+    "earth-power",
+    "shadow-ball",
+    "bulldoze",
+    "body-slam"
+  ],
+  "pyukumuku": [
+    "water-sport",
+    "bide",
+    "soak",
+    "harden"
+  ],
+  "type-null": [
+    "double-edge",
+    "take-down",
+    "tri-attack",
+    "razor-wind"
+  ],
+  "silvally": [
+    "explosion",
+    "multi-attack",
+    "iron-head",
+    "crush-claw"
+  ],
+  "minior-red-meteor": [
+    "self-destruct",
+    "explosion",
+    "double-edge",
+    "power-gem"
+  ],
+  "komala": [
+    "thrash",
+    "wood-hammer",
+    "body-slam",
+    "slam"
+  ],
+  "turtonator": [
+    "shell-trap",
+    "overheat",
+    "explosion",
+    "flamethrower"
+  ],
+  "togedemaru": [
+    "wild-charge",
+    "zing-zap",
+    "discharge",
+    "spark"
+  ],
+  "mimikyu-disguised": [
+    "wood-hammer",
+    "play-rough",
+    "shadow-claw",
+    "shadow-sneak"
+  ],
+  "bruxish": [
+    "synchronoise",
+    "wave-crash",
+    "aqua-tail",
+    "psychic-fangs"
+  ],
+  "drampa": [
+    "outrage",
+    "hyper-voice",
+    "dragon-pulse",
+    "blizzard"
+  ],
+  "dhelmise": [
+    "power-whip",
+    "energy-ball",
+    "phantom-force",
+    "shadow-ball"
+  ],
+  "jangmo-o": [
+    "outrage",
+    "dragon-claw",
+    "dragon-tail",
+    "body-slam"
+  ],
+  "hakamo-o": [
+    "outrage",
+    "close-combat",
+    "sky-uppercut",
+    "dragon-claw"
+  ],
+  "kommo-o": [
+    "clanging-scales",
+    "outrage",
+    "close-combat",
+    "sky-uppercut"
+  ],
+  "tapu-koko": [
+    "brave-bird",
+    "wild-charge",
+    "discharge",
+    "spark"
+  ],
+  "tapu-lele": [
+    "moonblast",
+    "extrasensory",
+    "psyshock",
+    "confusion"
+  ],
+  "tapu-bulu": [
+    "wood-hammer",
+    "skull-bash",
+    "megahorn",
+    "horn-leech"
+  ],
+  "tapu-fini": [
+    "hydro-pump",
+    "moonblast",
+    "surf",
+    "muddy-water"
+  ],
+  "cosmog": [
+    "teleport",
+    "splash",
+    "tackle",
+    "swift"
+  ],
+  "cosmoem": [
+    "cosmic-power",
+    "teleport",
+    "tackle",
+    "swift"
+  ],
+  "solgaleo": [
+    "giga-impact",
+    "sunsteel-strike",
+    "solar-beam",
+    "flare-blitz"
+  ],
+  "lunala": [
+    "moongeist-beam",
+    "dream-eater",
+    "psychic",
+    "phantom-force"
+  ],
+  "nihilego": [
+    "power-gem",
+    "venoshock",
+    "acid",
+    "clear-smog"
+  ],
+  "buzzwole": [
+    "focus-punch",
+    "superpower",
+    "hammer-arm",
+    "dynamic-punch"
+  ],
+  "pheromosa": [
+    "jump-kick",
+    "bug-buzz",
+    "lunge",
+    "bug-bite"
+  ],
+  "xurkitree": [
+    "power-whip",
+    "thunderbolt",
+    "discharge",
+    "thunder-punch"
+  ],
+  "celesteela": [
+    "skull-bash",
+    "double-edge",
+    "flash-cannon",
+    "air-slash"
+  ],
+  "kartana": [
+    "leaf-blade",
+    "razor-leaf",
+    "sacred-sword",
+    "brick-break"
+  ],
+  "guzzlord": [
+    "dragon-rush",
+    "thrash",
+    "belch",
+    "crunch"
+  ],
+  "necrozma": [
+    "photon-geyser",
+    "psycho-cut",
+    "confusion",
+    "mirror-shot"
+  ],
+  "magearna": [
+    "iron-head",
+    "mirror-shot",
+    "psybeam",
+    "aurora-beam"
+  ],
+  "marshadow": [
+    "jump-kick",
+    "spectral-thief",
+    "drain-punch",
+    "fire-punch"
+  ],
+  "poipole": [
+    "poison-jab",
+    "dragon-pulse",
+    "venoshock",
+    "acid"
+  ],
+  "naganadel": [
+    "dragon-pulse",
+    "dragon-rush",
+    "poison-jab",
+    "air-slash"
+  ],
+  "stakataka": [
+    "double-edge",
+    "iron-head",
+    "rock-slide",
+    "rock-throw"
+  ],
+  "blacephalon": [
+    "mind-blown",
+    "fire-blast",
+    "shadow-ball",
+    "mystical-fire"
+  ],
+  "zeraora": [
+    "plasma-fists",
+    "close-combat",
+    "wild-charge",
+    "spark"
+  ],
+  "meltan": [
+    "flash-cannon",
+    "thunderbolt",
+    "headbutt",
+    "facade"
+  ],
+  "melmetal": [
+    "hyper-beam",
+    "superpower",
+    "flash-cannon",
+    "thunder-punch"
+  ],
+  "grookey": [
+    "wood-hammer",
+    "uproar",
+    "razor-leaf",
+    "body-slam"
+  ],
+  "thwackey": [
+    "wood-hammer",
+    "double-edge",
+    "uproar",
+    "razor-leaf"
+  ],
+  "rillaboom": [
+    "wood-hammer",
+    "boomburst",
+    "drum-beating",
+    "uproar"
+  ],
+  "scorbunny": [
+    "double-edge",
+    "blaze-kick",
+    "burning-jealousy",
+    "bounce"
+  ],
+  "raboot": [
+    "double-edge",
+    "blaze-kick",
+    "ember",
+    "bounce"
+  ],
+  "cinderace": [
+    "pyro-ball",
+    "double-edge",
+    "ember",
+    "bounce"
+  ],
+  "sobble": [
+    "liquidation",
+    "dive",
+    "water-pulse",
+    "bounce"
+  ],
+  "drizzile": [
+    "liquidation",
+    "dive",
+    "water-pulse",
+    "water-gun"
+  ],
+  "inteleon": [
+    "hydro-pump",
+    "snipe-shot",
+    "liquidation",
+    "water-pulse"
+  ],
+  "skwovet": [
+    "belch",
+    "body-slam",
+    "tackle",
+    "crunch"
+  ],
+  "greedent": [
+    "belch",
+    "body-slam",
+    "covet",
+    "tackle"
+  ],
+  "rookidee": [
+    "brave-bird",
+    "drill-peck",
+    "air-slash",
+    "pluck"
+  ],
+  "corvisquire": [
+    "brave-bird",
+    "drill-peck",
+    "air-slash",
+    "pluck"
+  ],
+  "corviknight": [
+    "brave-bird",
+    "steel-wing",
+    "drill-peck",
+    "pluck"
+  ],
+  "blipbug": [
+    "struggle-bug",
+    "infestation",
+    "sticky-web",
+    "recover"
+  ],
+  "dottler": [
+    "future-sight",
+    "bug-buzz",
+    "leech-life",
+    "confusion"
+  ],
+  "orbeetle": [
+    "bug-buzz",
+    "psychic",
+    "confusion",
+    "struggle-bug"
+  ],
+  "nickit": [
+    "foul-play",
+    "sucker-punch",
+    "night-slash",
+    "assurance"
+  ],
+  "thievul": [
+    "foul-play",
+    "thief",
+    "crunch",
+    "sucker-punch"
+  ],
+  "gossifleur": [
+    "leaf-storm",
+    "energy-ball",
+    "giga-drain",
+    "hyper-voice"
+  ],
+  "eldegoss": [
+    "leaf-storm",
+    "energy-ball",
+    "hyper-voice",
+    "leaf-tornado"
+  ],
+  "wooloo": [
+    "double-edge",
+    "take-down",
+    "headbutt",
+    "facade"
+  ],
+  "dubwool": [
+    "last-resort",
+    "double-edge",
+    "take-down",
+    "body-slam"
+  ],
+  "chewtle": [
+    "hydro-pump",
+    "liquidation",
+    "dive",
+    "body-slam"
+  ],
+  "drednaw": [
+    "head-smash",
+    "razor-shell",
+    "liquidation",
+    "rock-tomb"
+  ],
+  "yamper": [
+    "wild-charge",
+    "spark",
+    "play-rough",
+    "crunch"
+  ],
+  "boltund": [
+    "wild-charge",
+    "spark",
+    "play-rough",
+    "crunch"
+  ],
+  "rolycoly": [
+    "smack-down",
+    "ancient-power",
+    "body-slam",
+    "dig"
+  ],
+  "carkol": [
+    "burn-up",
+    "stone-edge",
+    "flame-charge",
+    "smack-down"
+  ],
+  "coalossal": [
+    "burn-up",
+    "stone-edge",
+    "smack-down",
+    "flame-charge"
+  ],
+  "applin": [
+    "draco-meteor",
+    "tera-blast",
+    "grassy-glide",
+    "sucker-punch"
+  ],
+  "flapple": [
+    "dragon-rush",
+    "dragon-pulse",
+    "grav-apple",
+    "fly"
+  ],
+  "appletun": [
+    "energy-ball",
+    "dragon-pulse",
+    "apple-acid",
+    "headbutt"
+  ],
+  "silicobra": [
+    "earthquake",
+    "earth-power",
+    "dig",
+    "drill-run"
+  ],
+  "sandaconda": [
+    "skull-bash",
+    "earth-power",
+    "dig",
+    "drill-run"
+  ],
+  "cramorant": [
+    "hydro-pump",
+    "thrash",
+    "dive",
+    "drill-peck"
+  ],
+  "arrokuda": [
+    "double-edge",
+    "close-combat",
+    "liquidation",
+    "dive"
+  ],
+  "barraskewda": [
+    "double-edge",
+    "liquidation",
+    "dive",
+    "blizzard"
+  ],
+  "toxel": [
+    "belch",
+    "acid",
+    "tera-blast",
+    "facade"
+  ],
+  "toxtricity-amped": [
+    "belch",
+    "spark",
+    "shock-wave",
+    "acid"
+  ],
+  "sizzlipede": [
+    "burn-up",
+    "bug-buzz",
+    "fire-lash",
+    "lunge"
+  ],
+  "centiskorch": [
+    "burn-up",
+    "inferno",
+    "bug-buzz",
+    "fire-lash"
+  ],
+  "clobbopus": [
+    "superpower",
+    "close-combat",
+    "submission",
+    "brick-break"
+  ],
+  "grapploct": [
+    "superpower",
+    "submission",
+    "brick-break",
+    "rock-smash"
+  ],
+  "sinistea": [
+    "shadow-ball",
+    "dark-pulse",
+    "giga-drain",
+    "astonish"
+  ],
+  "polteageist": [
+    "shadow-ball",
+    "giga-drain",
+    "astonish",
+    "sucker-punch"
+  ],
+  "hatenna": [
+    "psychic",
+    "confusion",
+    "psybeam",
+    "dazzling-gleam"
+  ],
+  "hattrem": [
+    "psychic",
+    "confusion",
+    "psybeam",
+    "brutal-swing"
+  ],
+  "hatterene": [
+    "psycho-cut",
+    "psychic",
+    "dazzling-gleam",
+    "confusion"
+  ],
+  "impidimp": [
+    "foul-play",
+    "play-rough",
+    "dark-pulse",
+    "dazzling-gleam"
+  ],
+  "morgrem": [
+    "false-surrender",
+    "foul-play",
+    "play-rough",
+    "dark-pulse"
+  ],
+  "grimmsnarl": [
+    "false-surrender",
+    "spirit-break",
+    "foul-play",
+    "play-rough"
+  ],
+  "obstagoon": [
+    "cross-chop",
+    "night-slash",
+    "take-down",
+    "headbutt"
+  ],
+  "perrserker": [
+    "iron-head",
+    "thrash",
+    "metal-claw",
+    "slash"
+  ],
+  "cursola": [
+    "blizzard",
+    "hex",
+    "body-slam",
+    "power-gem"
+  ],
+  "sirfetchd": [
+    "meteor-assault",
+    "brave-bird",
+    "first-impression",
+    "brick-break"
+  ],
+  "mr-rime": [
+    "ice-shard",
+    "rapid-spin",
+    "pound",
+    "light-screen"
+  ],
+  "runerigus": [
+    "earthquake",
+    "shadow-claw",
+    "shadow-ball",
+    "hex"
+  ],
+  "milcery": [
+    "dazzling-gleam",
+    "draining-kiss",
+    "facade",
+    "tackle"
+  ],
+  "alcremie": [
+    "dazzling-gleam",
+    "alluring-voice",
+    "draining-kiss",
+    "drain-punch"
+  ],
+  "falinks": [
+    "close-combat",
+    "megahorn",
+    "body-press",
+    "first-impression"
+  ],
+  "pincurchin": [
+    "zing-zap",
+    "discharge",
+    "spark",
+    "thunder-shock"
+  ],
+  "snom": [
+    "bug-buzz",
+    "lunge",
+    "struggle-bug",
+    "skitter-smack"
+  ],
+  "frosmoth": [
+    "blizzard",
+    "bug-buzz",
+    "icy-wind",
+    "struggle-bug"
+  ],
+  "stonjourner": [
+    "stone-edge",
+    "mega-kick",
+    "rock-slide",
+    "rock-throw"
+  ],
+  "eiscue-ice": [
+    "blizzard",
+    "freeze-dry",
+    "surf",
+    "powder-snow"
+  ],
+  "indeedee-male": [
+    "last-resort",
+    "psychic",
+    "body-slam",
+    "psybeam"
+  ],
+  "morpeko-full-belly": [
+    "aura-wheel",
+    "thrash",
+    "crunch",
+    "spark"
+  ],
+  "cufant": [
+    "superpower",
+    "iron-head",
+    "high-horsepower",
+    "play-rough"
+  ],
+  "copperajah": [
+    "superpower",
+    "iron-head",
+    "high-horsepower",
+    "play-rough"
+  ],
+  "dracozolt": [
+    "dragon-rush",
+    "bolt-beak",
+    "dragon-pulse",
+    "discharge"
+  ],
+  "arctozolt": [
+    "blizzard",
+    "bolt-beak",
+    "icicle-crash",
+    "discharge"
+  ],
+  "dracovish": [
+    "dragon-rush",
+    "fishious-rend",
+    "dragon-pulse",
+    "dive"
+  ],
+  "arctovish": [
+    "blizzard",
+    "fishious-rend",
+    "icicle-crash",
+    "dive"
+  ],
+  "duraludon": [
+    "hyper-beam",
+    "dragon-claw",
+    "flash-cannon",
+    "metal-claw"
+  ],
+  "dreepy": [
+    "draco-meteor",
+    "bite",
+    "tera-blast",
+    "astonish"
+  ],
+  "drakloak": [
+    "last-resort",
+    "dragon-pulse",
+    "dragon-rush",
+    "double-edge"
+  ],
+  "dragapult": [
+    "dragon-rush",
+    "double-edge",
+    "phantom-force",
+    "dragon-breath"
+  ],
+  "zacian": [
+    "giga-impact",
+    "moonblast",
+    "close-combat",
+    "sacred-sword"
+  ],
+  "zamazenta": [
+    "giga-impact",
+    "close-combat",
+    "body-press",
+    "brick-break"
+  ],
+  "eternatus": [
+    "eternabeam",
+    "hyper-beam",
+    "outrage",
+    "dynamax-cannon"
+  ],
+  "kubfu": [
+    "focus-punch",
+    "close-combat",
+    "dynamic-punch",
+    "brick-break"
+  ],
+  "urshifu-single-strike": [
+    "focus-punch",
+    "close-combat",
+    "wicked-blow",
+    "dynamic-punch"
+  ],
+  "zarude": [
+    "power-whip",
+    "thrash",
+    "energy-ball",
+    "hammer-arm"
+  ],
+  "regieleki": [
+    "explosion",
+    "hyper-beam",
+    "zap-cannon",
+    "thrash"
+  ],
+  "regidrago": [
+    "dragon-energy",
+    "draco-meteor",
+    "explosion",
+    "hyper-beam"
+  ],
+  "glastrier": [
+    "blizzard",
+    "thrash",
+    "double-edge",
+    "icicle-crash"
+  ],
+  "spectrier": [
+    "thrash",
+    "double-edge",
+    "shadow-ball",
+    "hex"
+  ],
+  "calyrex": [
+    "solar-beam",
+    "future-sight",
+    "energy-ball",
+    "psychic"
+  ],
+  "wyrdeer": [
+    "double-edge",
+    "megahorn",
+    "psyshield-bash",
+    "take-down"
+  ],
+  "kleavor": [
+    "stone-axe",
+    "x-scissor",
+    "silver-wind",
+    "rock-slide"
+  ],
+  "ursaluna": [
+    "headlong-rush",
+    "high-horsepower",
+    "covet",
+    "slash"
+  ],
+  "basculegion-male": [
+    "wave-crash",
+    "phantom-force",
+    "shadow-ball",
+    "thrash"
+  ],
+  "sneasler": [
+    "close-combat",
+    "dire-claw",
+    "poison-jab",
+    "brick-break"
+  ],
+  "overqwil": [
+    "crunch",
+    "bite",
+    "aqua-tail",
+    "barb-barrage"
+  ],
+  "enamorus-incarnate": [
+    "superpower",
+    "moonblast",
+    "dazzling-gleam",
+    "uproar"
+  ],
+  "sprigatito": [
+    "energy-ball",
+    "seed-bomb",
+    "magical-leaf",
+    "play-rough"
+  ],
+  "floragato": [
+    "leaf-storm",
+    "energy-ball",
+    "seed-bomb",
+    "magical-leaf"
+  ],
+  "meowscarada": [
+    "leaf-storm",
+    "flower-trick",
+    "energy-ball",
+    "seed-bomb"
+  ],
+  "fuecoco": [
+    "fire-blast",
+    "flamethrower",
+    "incinerate",
+    "hyper-voice"
+  ],
+  "crocalor": [
+    "fire-blast",
+    "flamethrower",
+    "hyper-voice",
+    "incinerate"
+  ],
+  "skeledirge": [
+    "overheat",
+    "fire-blast",
+    "torch-song",
+    "flamethrower"
+  ],
+  "quaxly": [
+    "brave-bird",
+    "liquidation",
+    "aqua-cutter",
+    "water-gun"
+  ],
+  "quaxwell": [
+    "liquidation",
+    "aqua-cutter",
+    "water-pulse",
+    "water-gun"
+  ],
+  "quaquaval": [
+    "close-combat",
+    "aqua-step",
+    "mega-kick",
+    "liquidation"
+  ],
+  "lechonk": [
+    "double-edge",
+    "uproar",
+    "take-down",
+    "body-slam"
+  ],
+  "oinkologne-male": [
+    "double-edge",
+    "belch",
+    "uproar",
+    "take-down"
+  ],
+  "tarountula": [
+    "bug-buzz",
+    "skitter-smack",
+    "bug-bite",
+    "struggle-bug"
+  ],
+  "spidops": [
+    "skitter-smack",
+    "bug-bite",
+    "struggle-bug",
+    "body-slam"
+  ],
+  "nymble": [
+    "first-impression",
+    "bug-buzz",
+    "leech-life",
+    "struggle-bug"
+  ],
+  "lokix": [
+    "lunge",
+    "first-impression",
+    "throat-chop",
+    "assurance"
+  ],
+  "pawmi": [
+    "wild-charge",
+    "discharge",
+    "spark",
+    "dig"
+  ],
+  "pawmo": [
+    "wild-charge",
+    "discharge",
+    "spark",
+    "dig"
+  ],
+  "pawmot": [
+    "close-combat",
+    "wild-charge",
+    "discharge",
+    "spark"
+  ],
+  "tandemaus": [
+    "hyper-voice",
+    "play-rough",
+    "pound",
+    "echoed-voice"
+  ],
+  "maushold-family-of-four": [
+    "hyper-voice",
+    "play-rough",
+    "pound",
+    "echoed-voice"
+  ],
+  "fidough": [
+    "last-resort",
+    "double-edge",
+    "play-rough",
+    "alluring-voice"
+  ],
+  "dachsbun": [
+    "last-resort",
+    "double-edge",
+    "play-rough",
+    "alluring-voice"
+  ],
+  "smoliv": [
+    "energy-ball",
+    "seed-bomb",
+    "facade",
+    "razor-leaf"
+  ],
+  "dolliv": [
+    "energy-ball",
+    "seed-bomb",
+    "facade",
+    "razor-leaf"
+  ],
+  "arboliva": [
+    "petal-dance",
+    "energy-ball",
+    "petal-blizzard",
+    "seed-bomb"
+  ],
+  "squawkabilly-green-plumage": [
+    "brave-bird",
+    "uproar",
+    "fly",
+    "air-slash"
+  ],
+  "nacli": [
+    "stone-edge",
+    "earthquake",
+    "rock-slide",
+    "rock-throw"
+  ],
+  "naclstack": [
+    "stone-edge",
+    "earthquake",
+    "rock-slide",
+    "rock-throw"
+  ],
+  "garganacl": [
+    "stone-edge",
+    "hammer-arm",
+    "earthquake",
+    "rock-slide"
+  ],
+  "charcadet": [
+    "flare-blitz",
+    "fire-blast",
+    "heat-wave",
+    "flamethrower"
+  ],
+  "armarouge": [
+    "armor-cannon",
+    "psyshock",
+    "mystical-fire",
+    "flamethrower"
+  ],
+  "ceruledge": [
+    "flare-blitz",
+    "shadow-claw",
+    "bitter-blade",
+    "lava-plume"
+  ],
+  "tadbulb": [
+    "zap-cannon",
+    "discharge",
+    "spark",
+    "thunder-shock"
+  ],
+  "bellibolt": [
+    "zap-cannon",
+    "discharge",
+    "spark",
+    "thunder-shock"
+  ],
+  "wattrel": [
+    "brave-bird",
+    "discharge",
+    "air-slash",
+    "spark"
+  ],
+  "kilowattrel": [
+    "hurricane",
+    "discharge",
+    "air-slash",
+    "spark"
+  ],
+  "maschiff": [
+    "double-edge",
+    "crunch",
+    "jaw-lock",
+    "dark-pulse"
+  ],
+  "mabosstiff": [
+    "double-edge",
+    "outrage",
+    "crunch",
+    "jaw-lock"
+  ],
+  "shroodle": [
+    "gunk-shot",
+    "poison-jab",
+    "slash",
+    "scratch"
+  ],
+  "grafaiai": [
+    "gunk-shot",
+    "poison-jab",
+    "slash",
+    "scratch"
+  ],
+  "bramblin": [
+    "power-whip",
+    "phantom-force",
+    "energy-ball",
+    "giga-drain"
+  ],
+  "brambleghast": [
+    "power-whip",
+    "phantom-force",
+    "energy-ball",
+    "giga-drain"
+  ],
+  "toedscool": [
+    "power-whip",
+    "earth-power",
+    "seed-bomb",
+    "giga-drain"
+  ],
+  "toedscruel": [
+    "power-whip",
+    "earth-power",
+    "seed-bomb",
+    "giga-drain"
+  ],
+  "klawf": [
+    "rock-slide",
+    "high-horsepower",
+    "rock-throw",
+    "rock-tomb"
+  ],
+  "capsakid": [
+    "solar-beam",
+    "energy-ball",
+    "seed-bomb",
+    "giga-drain"
+  ],
+  "scovillain": [
+    "overheat",
+    "solar-beam",
+    "flamethrower",
+    "fire-fang"
+  ],
+  "rellor": [
+    "gunk-shot",
+    "bug-buzz",
+    "lunge",
+    "leech-life"
+  ],
+  "rabsca": [
+    "bug-buzz",
+    "psychic",
+    "extrasensory",
+    "lunge"
+  ],
+  "flittle": [
+    "foul-play",
+    "psybeam",
+    "confusion",
+    "uproar"
+  ],
+  "espathra": [
+    "last-resort",
+    "lumina-crash",
+    "psychic",
+    "drill-peck"
+  ],
+  "tinkatink": [
+    "play-rough",
+    "flash-cannon",
+    "metal-claw",
+    "fairy-wind"
+  ],
+  "tinkatuff": [
+    "play-rough",
+    "flash-cannon",
+    "metal-claw",
+    "fairy-wind"
+  ],
+  "tinkaton": [
+    "gigaton-hammer",
+    "play-rough",
+    "flash-cannon",
+    "metal-claw"
+  ],
+  "wiglett": [
+    "liquidation",
+    "blizzard",
+    "earth-power",
+    "water-pulse"
+  ],
+  "wugtrio": [
+    "liquidation",
+    "blizzard",
+    "earth-power",
+    "water-pulse"
+  ],
+  "bombirdier": [
+    "wing-attack",
+    "thief",
+    "knock-off",
+    "pluck"
+  ],
+  "finizen": [
+    "hydro-pump",
+    "aqua-tail",
+    "dive",
+    "blizzard"
+  ],
+  "palafin-zero": [
+    "focus-punch",
+    "wave-crash",
+    "hydro-pump",
+    "aqua-tail"
+  ],
+  "varoom": [
+    "gunk-shot",
+    "spin-out",
+    "iron-head",
+    "poison-jab"
+  ],
+  "revavroom": [
+    "gunk-shot",
+    "spin-out",
+    "iron-head",
+    "poison-jab"
+  ],
+  "cyclizar": [
+    "double-edge",
+    "dragon-rush",
+    "dragon-pulse",
+    "body-slam"
+  ],
+  "orthworm": [
+    "iron-tail",
+    "double-edge",
+    "iron-head",
+    "earthquake"
+  ],
+  "glimmet": [
+    "self-destruct",
+    "sludge-wave",
+    "power-gem",
+    "rock-slide"
+  ],
+  "glimmora": [
+    "self-destruct",
+    "sludge-wave",
+    "power-gem",
+    "rock-slide"
+  ],
+  "greavard": [
+    "double-edge",
+    "phantom-force",
+    "play-rough",
+    "dig"
+  ],
+  "houndstone": [
+    "double-edge",
+    "phantom-force",
+    "last-respects",
+    "play-rough"
+  ],
+  "flamigo": [
+    "brave-bird",
+    "mega-kick",
+    "air-slash",
+    "wing-attack"
+  ],
+  "cetoddle": [
+    "blizzard",
+    "double-edge",
+    "ice-spinner",
+    "take-down"
+  ],
+  "cetitan": [
+    "blizzard",
+    "double-edge",
+    "ice-spinner",
+    "take-down"
+  ],
+  "veluza": [
+    "double-edge",
+    "liquidation",
+    "blizzard",
+    "aqua-cutter"
+  ],
+  "dondozo": [
+    "wave-crash",
+    "double-edge",
+    "aqua-tail",
+    "dive"
+  ],
+  "tatsugiri-curly": [
+    "draco-meteor",
+    "muddy-water",
+    "dragon-pulse",
+    "water-pulse"
+  ],
+  "annihilape": [
+    "close-combat",
+    "cross-chop",
+    "thrash",
+    "outrage"
+  ],
+  "clodsire": [
+    "earthquake",
+    "sludge-wave",
+    "megahorn",
+    "poison-jab"
+  ],
+  "farigiraf": [
+    "psychic",
+    "body-slam",
+    "stomp",
+    "psybeam"
+  ],
+  "dudunsparce-two-segment": [
+    "boomburst",
+    "double-edge",
+    "hyper-drill",
+    "hurricane"
+  ],
+  "kingambit": [
+    "kowtow-cleave",
+    "iron-head",
+    "night-slash",
+    "metal-claw"
+  ],
+  "great-tusk": [
+    "giga-impact",
+    "head-smash",
+    "close-combat",
+    "headlong-rush"
+  ],
+  "scream-tail": [
+    "boomburst",
+    "play-rough",
+    "psychic-fangs",
+    "hyper-voice"
+  ],
+  "brute-bonnet": [
+    "solar-beam",
+    "thrash",
+    "giga-drain",
+    "sucker-punch"
+  ],
+  "flutter-mane": [
+    "moonblast",
+    "phantom-force",
+    "dazzling-gleam",
+    "shadow-ball"
+  ],
+  "slither-wing": [
+    "superpower",
+    "thrash",
+    "first-impression",
+    "lunge"
+  ],
+  "sandy-shocks": [
+    "zap-cannon",
+    "earth-power",
+    "discharge",
+    "spark"
+  ],
+  "iron-treads": [
+    "steel-roller",
+    "giga-impact",
+    "earthquake",
+    "megahorn"
+  ],
+  "iron-bundle": [
+    "hydro-pump",
+    "blizzard",
+    "ice-beam",
+    "freeze-dry"
+  ],
+  "iron-hands": [
+    "focus-punch",
+    "close-combat",
+    "wild-charge",
+    "body-press"
+  ],
+  "iron-jugulis": [
+    "hyper-beam",
+    "outrage",
+    "crunch",
+    "dark-pulse"
+  ],
+  "iron-moth": [
+    "overheat",
+    "sludge-wave",
+    "fiery-dance",
+    "hurricane"
+  ],
+  "iron-thorns": [
+    "giga-impact",
+    "stone-edge",
+    "wild-charge",
+    "thunder-fang"
+  ],
+  "frigibax": [
+    "draco-meteor",
+    "blizzard",
+    "ice-beam",
+    "icicle-crash"
+  ],
+  "arctibax": [
+    "blizzard",
+    "ice-beam",
+    "icicle-crash",
+    "dragon-tail"
+  ],
+  "baxcalibur": [
+    "glaive-rush",
+    "ice-beam",
+    "icicle-crash",
+    "dragon-claw"
+  ],
+  "gimmighoul": [
+    "shadow-ball",
+    "hex",
+    "take-down",
+    "power-gem"
+  ],
+  "gholdengo": [
+    "make-it-rain",
+    "shadow-ball",
+    "flash-cannon",
+    "power-gem"
+  ],
+  "wo-chien": [
+    "power-whip",
+    "foul-play",
+    "dark-pulse",
+    "giga-drain"
+  ],
+  "chien-pao": [
+    "icicle-crash",
+    "dark-pulse",
+    "throat-chop",
+    "night-slash"
+  ],
+  "ting-lu": [
+    "earthquake",
+    "thrash",
+    "dark-pulse",
+    "throat-chop"
+  ],
+  "chi-yu": [
+    "overheat",
+    "inferno",
+    "dark-pulse",
+    "lava-plume"
+  ],
+  "roaring-moon": [
+    "dragon-rush",
+    "double-edge",
+    "dragon-claw",
+    "throat-chop"
+  ],
+  "iron-valiant": [
+    "close-combat",
+    "future-sight",
+    "moonblast",
+    "dazzling-gleam"
+  ],
+  "koraidon": [
+    "giga-impact",
+    "outrage",
+    "close-combat",
+    "collision-course"
+  ],
+  "miraidon": [
+    "hyper-beam",
+    "outrage",
+    "thunder",
+    "overheat"
+  ],
+  "walking-wake": [
+    "outrage",
+    "hydro-pump",
+    "dragon-rush",
+    "dragon-pulse"
+  ],
+  "iron-leaves": [
+    "solar-blade",
+    "close-combat",
+    "megahorn",
+    "leaf-blade"
+  ],
+  "dipplin": [
+    "draco-meteor",
+    "energy-ball",
+    "dragon-pulse",
+    "dragon-tail"
+  ],
+  "poltchageist": [
+    "leaf-storm",
+    "energy-ball",
+    "shadow-ball",
+    "giga-drain"
+  ],
+  "sinistcha": [
+    "leaf-storm",
+    "matcha-gotcha",
+    "energy-ball",
+    "shadow-ball"
+  ],
+  "okidogi": [
+    "giga-impact",
+    "superpower",
+    "close-combat",
+    "poison-jab"
+  ],
+  "munkidori": [
+    "future-sight",
+    "sludge-wave",
+    "psychic",
+    "poison-jab"
+  ],
+  "fezandipiti": [
+    "moonblast",
+    "cross-poison",
+    "disarming-voice",
+    "acid-spray"
+  ],
+  "ogerpon": [
+    "wood-hammer",
+    "power-whip",
+    "ivy-cudgel",
+    "superpower"
+  ],
+  "archaludon": [
+    "electro-shot",
+    "hyper-beam",
+    "dragon-claw",
+    "flash-cannon"
+  ],
+  "hydrapple": [
+    "power-whip",
+    "fickle-beam",
+    "energy-ball",
+    "dragon-pulse"
+  ],
+  "gouging-fire": [
+    "outrage",
+    "flare-blitz",
+    "raging-fury",
+    "fire-blast"
+  ],
+  "raging-bolt": [
+    "zap-cannon",
+    "thunder",
+    "dragon-hammer",
+    "dragon-pulse"
+  ],
+  "iron-boulder": [
+    "giga-impact",
+    "stone-edge",
+    "mighty-cleave",
+    "megahorn"
+  ],
+  "iron-crown": [
+    "hyper-beam",
+    "future-sight",
+    "smart-strike",
+    "psyshock"
+  ],
+  "terapagos": [
+    "tera-starstorm",
+    "double-edge",
+    "tri-attack",
+    "body-slam"
+  ],
+  "pecharunt": [
+    "gunk-shot",
+    "malignant-chain",
+    "shadow-ball",
+    "foul-play"
+  ]
+}
